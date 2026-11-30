@@ -164,5 +164,15 @@
     "licenses": [
       "LICENSE"
     ]
+  },
+  "https://github.com/tommy0103/better-readme-skill.git": {
+    "commit": "fa3dce198b4b6f798ffc61c6483e7e7aa15b8cde",
+    "skills": [
+      "better-readme"
+    ],
+    "path": "skills/{skill}",
+    "licenses": [
+      "LICENSE"
+    ]
   }
 }
