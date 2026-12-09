@@ -1,6 +1,6 @@
 {
   "https://github.com/emilkowalski/skills.git": {
-    "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+    "commit": "fba220cc17cf5699e925e6b7eac006c36eed0d00",
     "skills": [
       "animate",
       "animate-expo",
@@ -54,7 +54,7 @@
     "licenses": []
   },
   "https://github.com/heydamir/unslop.git": {
-    "commit": "620163eedb3529d9cd23a3994ed8d287d06f760d",
+    "commit": "8091f22aaf303843caf45528541f746b4767e3de",
     "skills": [
       "unslop"
     ],
@@ -64,7 +64,7 @@
     ]
   },
   "https://github.com/t3dotgg/tstack.git": {
-    "commit": "11e37a74d0a6868c121cd0910ab2b3bd9873b92a",
+    "commit": "1a1d7b076a633d31a33b2f3b984b7f9a9351246d",
     "skills": [
       "babysit-pr",
       "modernize",
@@ -123,7 +123,7 @@
     "branch": "next"
   },
   "https://github.com/jakubkrehel/skills.git": {
-    "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+    "commit": "185cb53a3035d48212cb9b553770400c89e249f3",
     "skills": [
       "better-accessibility",
       "better-layout",
