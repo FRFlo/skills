@@ -51,6 +51,7 @@ Collection de skills réutilisables pour les agents de développement. Chaque sk
 
 | Skill | Utilisation |
 | --- | --- |
+| [commit](skills/commit/SKILL.md) | Créer des commits Git conventionnels. |
 | [codebase-design](skills/codebase-design/SKILL.md) | Concevoir des interfaces de modules claires. |
 | [domain-modeling](skills/domain-modeling/SKILL.md) | Clarifier les concepts et le vocabulaire métier. |
 | [file-pr](skills/file-pr/SKILL.md) | Préparer une pull request concise. |
