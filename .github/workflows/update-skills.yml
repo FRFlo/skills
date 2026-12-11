@@ -52,6 +52,7 @@ jobs:
             rm -rf "skills/$name"
             cp -a "$skill" "skills/$name"
           done
+          scripts/build-file-pr-patch.sh "$tmp/staged/file-pr/SKILL.md"
           cp "$tmp/lock.json" skills-sources.lock.json
       - name: Proposer les mises à jour
         uses: peter-evans/create-pull-request@v7

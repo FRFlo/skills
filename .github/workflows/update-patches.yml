@@ -1,0 +1,42 @@
+name: Actualiser le patch de file-pr
+
+on:
+  push:
+    branches: [develop]
+    paths:
+      - skills/commit/SKILL.md
+      - scripts/build-file-pr-patch.sh
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Régénérer le patch depuis le file-pr amont
+        shell: bash
+        run: |
+          set -euo pipefail
+          source=https://github.com/t3dotgg/tstack.git
+          revision=$(jq -r --arg source "$source" '.[$source].commit' skills-sources.lock.json)
+          upstream=$(mktemp -d)
+          git clone --quiet "$source" "$upstream"
+          git -C "$upstream" checkout --quiet "$revision"
+          scripts/build-file-pr-patch.sh "$upstream/skills/file-pr/SKILL.md"
+      - name: Proposer la mise à jour
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: automation/update-file-pr-patch
+          delete-branch: true
+          add-paths: |
+            patches/file-pr.patch
+            skills/file-pr/SKILL.md
+          commit-message: 'chore(file-pr): actualiser le patch depuis le skill commit'
+          title: 'chore(file-pr): actualiser le patch depuis le skill commit'
+          body: 'Régénération de `patches/file-pr.patch` et de `skills/file-pr/SKILL.md` après une modification du skill `commit`.'
