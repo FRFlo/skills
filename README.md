@@ -104,7 +104,7 @@ Pour choisir parmi tous les skills, lancez `npx skills add FRFlo/skills`. Ajoute
 
 Les révisions importées sont consignées dans [skills-sources.lock.json](skills-sources.lock.json). Le workflow [Actualiser les skills](.github/workflows/update-skills.yml) vérifie les sources chaque lundi à 6 h UTC et ouvre ou actualise une pull request si nécessaire. Il peut aussi être lancé manuellement depuis GitHub Actions. L’ouverture de pull requests par GitHub Actions doit être autorisée dans les paramètres du dépôt. Les chemins des skills et les licences à copier sont définis dans ce fichier JSON.
 
-La synchronisation remplace entièrement les dossiers des skills suivis par leur contenu amont ; les modifications locales dans ces dossiers doivent donc être proposées aux dépôts d'origine.
+La synchronisation remplace entièrement les dossiers des skills suivis par leur contenu amont ; les modifications locales dans ces dossiers doivent donc être proposées aux dépôts d'origine, sauf `file-pr`, qui embarque le contenu du skill `commit`. Son correctif [patches/file-pr.patch](patches/file-pr.patch) est généré par [build-file-pr-patch.sh](scripts/build-file-pr-patch.sh) : le workflow de synchronisation le reconstruit sur la version amont, et le workflow [Actualiser le patch de file-pr](.github/workflows/update-patches.yml) ouvre une pull request dès que `skills/commit/SKILL.md` change. Ne modifiez donc pas `file-pr` à la main : changez `commit`.
 
 ## Utilisation
 
