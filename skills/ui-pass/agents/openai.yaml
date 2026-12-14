@@ -1,0 +1,5 @@
+interface:
+  display_name: "UI Pass"
+  short_description: "Stress, review and polish an existing screen, then leave a PR ready to merge."
+policy:
+  allow_implicit_invocation: false

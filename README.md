@@ -11,6 +11,7 @@ Ces skills en enchaînent d’autres. Ils se lancent explicitement, par exemple 
 | [fix-send](skills/fix-send/SKILL.md) | Corriger un bug | `systematic-debugging`, `ponytail`, `karpathy-guidelines` | `full-send` |
 | [think-send](skills/think-send/SKILL.md) | Une fonctionnalité encore floue | `grilling`, `show-me`, `domain-modeling`, `codebase-design` | `full-send` |
 | [ui-new](skills/ui-new/SKILL.md) | Un nouvel écran | `build-design`, `prototype`, `pick-ui-library`, `state-machine` | `full-stop` |
+| [ui-pass](skills/ui-pass/SKILL.md) | Finir un écran existant | `break-ui`, `better-interface` et les `better-*`, `mobile-native`, `unslop`, `interface-review` | `full-stop` |
 
 ## Index
 
