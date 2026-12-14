@@ -1,0 +1,5 @@
+interface:
+  display_name: "Deep Review"
+  short_description: "Review an important change for bugs, security and simplicity, with a second model, and report."
+policy:
+  allow_implicit_invocation: false
