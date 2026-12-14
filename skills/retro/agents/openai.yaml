@@ -1,0 +1,5 @@
+interface:
+  display_name: "Retro"
+  short_description: "Keep what this session taught: design corrections as rules, hard-won procedures as skills."
+policy:
+  allow_implicit_invocation: false
