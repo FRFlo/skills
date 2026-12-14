@@ -14,6 +14,7 @@ Ces skills en enchaînent d’autres. Ils se lancent explicitement, par exemple 
 | [ui-pass](skills/ui-pass/SKILL.md) | Finir un écran existant | `break-ui`, `better-interface` et les `better-*`, `mobile-native`, `unslop`, `interface-review` | `full-stop` |
 | [motion-pass](skills/motion-pass/SKILL.md) | Les animations | `remove-`, `improve-`, `find-`, `review-animations`, `animate`, `choreograph`, `gestures`, etc. | `full-stop` |
 | [deep-review](skills/deep-review/SKILL.md) | Relire un changement important | `ponytail-review`, `security-audit`, `sol-loop` ou `council`, `receiving-code-review` | rapport |
+| [sweep](skills/sweep/SKILL.md) | Nettoyer un dépôt | `ponytail-audit`, `ponytail-debt`, `prune-tests`, `security-audit` | `full-stop`, une PR par lot |
 
 ## Index
 
