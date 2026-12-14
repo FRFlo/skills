@@ -138,7 +138,10 @@
       "build-design",
       "interface-review",
       "state-machine",
-      "explain-interface"
+      "explain-interface",
+      "better-interface",
+      "better-motion",
+      "better-ui"
     ],
     "path": "skills/{skill}",
     "licenses": [

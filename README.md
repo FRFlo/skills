@@ -47,6 +47,9 @@ Collection de skills réutilisables pour les agents de développement. Chaque sk
 | [unslop](skills/unslop/SKILL.md) | Revoir et améliorer une interface pour lui donner une identité visuelle propre. |
 
 | [vocabulary](skills/vocabulary/SKILL.md) | Trouver le vocabulaire précis du design et des interfaces. |
+| [better-interface](skills/better-interface/SKILL.md) | Passer une interface en revue avec tous les skills `better-*` et rendre un seul rapport. |
+| [better-motion](skills/better-motion/SKILL.md) | Décider ce qui doit bouger et le construire avec des valeurs précises. |
+| [better-ui](skills/better-ui/SKILL.md) | Soigner les surfaces et les icônes avec des valeurs précises. |
 
 ### Développement et méthodes
 
@@ -99,7 +102,7 @@ Pour choisir parmi tous les skills, lancez `npx skills add FRFlo/skills`. Ajoute
 - [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) : karpathy-guidelines.
 - [kulaxyz/self-learning-skills](https://github.com/kulaxyz/self-learning-skills) : self-learning.
 - [ali-kassir-phd/designing-data-visualizations](https://github.com/ali-kassir-phd/designing-data-visualizations) : designing-data-visualizations.
-- [jakubkrehel/skills](https://github.com/jakubkrehel/skills) : better-accessibility, better-colors, better-layout, better-typography, better-writing, build-design, explain-interface, interface-review et state-machine.
+- [jakubkrehel/skills](https://github.com/jakubkrehel/skills) : better-accessibility, better-colors, better-layout, better-typography, better-writing, build-design, explain-interface, interface-review, state-machine, better-interface, better-motion et better-ui.
 - [waffleflopper/ai-tools](https://github.com/waffleflopper/ai-tools) : codebase-design, domain-modeling, grilling, prune-tests et show-me.
 - [obra/superpowers](https://github.com/obra/superpowers) : receiving-code-review et systematic-debugging.
 - [index-how/vocabulary](https://github.com/index-how/vocabulary) : vocabulary.
