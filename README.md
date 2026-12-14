@@ -2,6 +2,14 @@
 
 Collection de skills réutilisables pour les agents de développement. Chaque skill contient un fichier `SKILL.md` qui précise quand l'utiliser et les instructions à suivre ; certains comprennent aussi des références, recettes ou scripts.
 
+## Combinaisons
+
+Ces skills en enchaînent d’autres. Ils se lancent explicitement, par exemple `/fix-send`, et ont besoin que les skills qu’ils appellent soient installés à côté d’eux : le plus simple est d’installer toute la collection. Ceux qui finissent par `full-send` mergent sans redemander.
+
+| Combinaison | Pour quand | Skills combinés | Fin |
+| --- | --- | --- | --- |
+| [fix-send](skills/fix-send/SKILL.md) | Corriger un bug | `systematic-debugging`, `ponytail`, `karpathy-guidelines` | `full-send` |
+
 ## Index
 
 ### Animation et interactions
