@@ -1,0 +1,5 @@
+interface:
+  display_name: "Onboard"
+  short_description: "Prepare a project for coding agents: AGENTS.md, identity and README."
+policy:
+  allow_implicit_invocation: false
