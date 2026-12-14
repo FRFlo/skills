@@ -29,6 +29,7 @@ Collection de skills réutilisables pour les agents de développement. Chaque sk
 | [better-typography](skills/better-typography/SKILL.md) | Améliorer la typographie et le rendu du texte. |
 | [better-writing](skills/better-writing/SKILL.md) | Rédiger et relire les textes d’interface. |
 | [build-design](skills/build-design/SKILL.md) | Construire une interface à partir d’une maquette ou d’une image. |
+| [create-identity-skill](skills/create-identity-skill/SKILL.md) | Faire choisir l’identité d’un projet à l’utilisateur, puis la fixer : `DESIGN.md`, skill d’identité et règles de lint. |
 | [explain-interface](skills/explain-interface/SKILL.md) | Expliquer la construction d’une interface ou d’un effet visuel. |
 | [interface-review](skills/interface-review/SKILL.md) | Repérer les régressions d’interface dans un changement. |
 | [learn-taste](skills/learn-taste/SKILL.md) | Conserver les corrections et préférences de design d’un projet. |
@@ -52,6 +53,7 @@ Collection de skills réutilisables pour les agents de développement. Chaque sk
 | Skill | Utilisation |
 | --- | --- |
 | [commit](skills/commit/SKILL.md) | Créer des commits Git conventionnels. |
+| [create-agents-md](skills/create-agents-md/SKILL.md) | Créer, auditer et restructurer les fichiers `AGENTS.md` à partir du dépôt et des choix de l’utilisateur. |
 | [codebase-design](skills/codebase-design/SKILL.md) | Concevoir des interfaces de modules claires. |
 | [domain-modeling](skills/domain-modeling/SKILL.md) | Clarifier les concepts et le vocabulaire métier. |
 | [file-pr](skills/file-pr/SKILL.md) | Préparer une pull request concise. |
