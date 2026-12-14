@@ -66,6 +66,20 @@ Values show inconsistencies. Screens show problems. `scripts/coverage.mjs` print
 
 **Navigation as a whole**: number of entries, their order, what each platform shows, what is reached in one tap.
 
+For the components, these questions find most problems:
+
+| Component | Ask |
+| --- | --- |
+| Tooltip, badge, notice | Does its colour mean something else elsewhere? Does it hide information that a phone never shows? |
+| Dialog, sheet, menu | Where does focus land? Is closing faster than opening? What happens if it is interrupted? |
+| Select, checkbox, tabs | Total time of the effect, delays and cascades included, for something used dozens of times a day? |
+| Loading, notice, toast | Is it announced? Does it replay when it was already there? What remains with reduced motion? |
+| Table, chart, figures | Same number format everywhere? Series told apart without colour? Missing value? |
+| Button | Are all variants used? Which two are confused? |
+| Collapsible, list | Can it be reversed midway? Does it animate layout properties? |
+
+**A description is not a review.** "Orange tooltip, opens in 150 ms" says what the code says. The note is finished when it adds a judgement: "the tooltip has the colour of the main button, so every hover looks like an action". For each screen, write at least what you would change first if it were yours, even when it works, then decide whether it deserves a question.
+
 **Write a finding when** something would bother, mislead or exclude someone, when two places do the same thing differently, or when the result is nobody's choice. Not when you merely describe: "six variants, visible focus" is documentation.
 
 | Not a finding | Finding |
