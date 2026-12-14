@@ -53,7 +53,7 @@ Take the ledger's groups one by one, starting with those where a mistake costs m
 
 1. **Open** the files it cites, plus those the lines describe without naming. A group is usually five to ten files.
 2. **Judge** each line with section 2: is it true today, is it a constraint or a description, who needs it?
-3. **Write** what survives in its new place. First choice: a nested `AGENTS.md` beside the code, loaded when someone works there. Then a skill, for a kind of task. `docs/` only if people read it too. Never a "misc" file: what has no home usually has no use.
+3. **Write** what survives in its new place. Leaving it in the root has to be justified: a rule about one folder paid for by every task is what made the file long. Two or three rules about the same folder are enough for a nested file. First choice: a nested `AGENTS.md` beside the code, loaded when someone works there. Then a skill, for a kind of task. `docs/` only if people read it too. Never a "misc" file: what has no home usually has no use.
 4. **Remove** the old lines from the file they came from, and leave one routing line at the root if someone outside the folder must know.
 5. **Fill in** the rows: verdict, what you opened, new place. Then the next group.
 
@@ -64,7 +64,7 @@ Two opposite failures to avoid: a short file that lost its constraints, and the 
 When all groups are done:
 
 1. Reread the root in the template's order, and merge what now says the same thing. Keep generated blocks byte for byte.
-2. **Nothing lost.** `ledger.mjs --lost` lists the values and names that disappeared. By reading, check the rest: orders ("before", "after"), prohibitions, exceptions, pairs of files. Every absence must be a decision: found in a check, false, or restored.
+2. **Nothing lost.** `ledger.mjs --lost` lists the values and names that disappeared. Names from deleted descriptions are normal there. Read each number, limit and prohibition one by one. By reading, check the rest: orders ("before", "after"), prohibitions, exceptions, pairs of files. Every absence must be a decision: found in a check, false, or restored.
 
 Example of rows:
 
