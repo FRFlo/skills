@@ -12,6 +12,7 @@ Ces skills en enchaînent d’autres. Ils se lancent explicitement, par exemple 
 | [think-send](skills/think-send/SKILL.md) | Une fonctionnalité encore floue | `grilling`, `show-me`, `domain-modeling`, `codebase-design` | `full-send` |
 | [ui-new](skills/ui-new/SKILL.md) | Un nouvel écran | `build-design`, `prototype`, `pick-ui-library`, `state-machine` | `full-stop` |
 | [ui-pass](skills/ui-pass/SKILL.md) | Finir un écran existant | `break-ui`, `better-interface` et les `better-*`, `mobile-native`, `unslop`, `interface-review` | `full-stop` |
+| [motion-pass](skills/motion-pass/SKILL.md) | Les animations | `remove-`, `improve-`, `find-`, `review-animations`, `animate`, `choreograph`, `gestures`, etc. | `full-stop` |
 
 ## Index
 
