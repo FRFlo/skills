@@ -1,0 +1,5 @@
+interface:
+  display_name: "New UI"
+  short_description: "Build a new screen or component, from the design or from variants, to a PR ready to merge."
+policy:
+  allow_implicit_invocation: false
