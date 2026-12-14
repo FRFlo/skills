@@ -9,7 +9,7 @@ An agent that does not know a product's identity invents one, different in each 
 
 **The document is the result; the user's choices are the work.** An identity extracted without asking anything only freezes past accidents.
 
-**It is long work, and reading is most of it.** On a product with thirty screens, expect dozens of files opened and several rounds of questions. Stop in only two cases: to put a round of questions to the user, or because every pass is done. A sample, an incomplete table or an absent user are not reasons to hand back: take the next batch. If the session does have to end early, leave whole passes finished, questions included, and name the next one, so that "continue" is enough to resume from the coverage file.
+**It is long work, and judging screens is most of it.** On a product with thirty screens, expect dozens of files opened and several rounds of questions. Stop in only two cases: to put a round of questions to the user, or because every pass is done. A sample, an incomplete table or an absent user are not reasons to hand back: take the next batch. If the session does have to end early, leave whole passes finished, questions included, and name the next one, so that "continue" is enough to resume from the coverage file.
 
 In Codex, suggest that the user start with `/goal`, with what counts as finished: it keeps the agent going where a plain request stops early. Example: `/goal Create this project's identity with create-identity-skill. Finished when the agreed batches are read, every pass is done and phase 7 is checked.` Choose the number of batches with the quota in mind.
 
@@ -93,7 +93,7 @@ Each line says who decided: `user`, `delegated` or `agent`. Two cases without qu
 
 Start from [assets/DESIGN.template.md](assets/DESIGN.template.md) and follow [references/design-reference.md](references/design-reference.md), which says for each section what it must answer. Remove sections with nothing to say.
 
-Measure the contrast of each pair that is really used. Measuring is your job, never an option offered to the user:
+Measure the contrast of the pairs people read: the token report below, plus the translucent combinations seen on the screens opened, about twenty in all. Measuring is your job, never an option offered to the user. It is also the easiest place to lose an hour: list the failures and go back to the screens.
 
 ```sh
 node <skill folder>/scripts/contrast.mjs --tokens <main css>      # all usual pairs, in each theme
@@ -119,7 +119,7 @@ It points to `DESIGN.md` rather than copying it: a value lives in one place. Rep
 
 ## Phase 7: Prove it
 
-Do all of it for a full system, the first three steps for a short document.
+Do all of it for a full system, the first three steps for a short document. One pass is enough: correct what it finds, do not start an audit of the audit.
 
 1. **Values**: pick fifteen across `DESIGN.md` (five if it is short), find each in the code. A single mismatch means checking the whole section.
 2. **Paths and names**: every file, component, token and command cited exists **and is used**. A component that only appears on a demo page is not part of the identity.
