@@ -76,6 +76,11 @@ Collection de skills réutilisables pour les agents de développement. Chaque sk
 | [self-learning](skills/self-learning/SKILL.md) | Transformer une méthode ou une découverte issue d'une session en skill réutilisable. |
 | [takeover](skills/takeover/SKILL.md) | Reprendre et mener à terme une pull request, une branche ou le travail d’un agent. |
 | [write-swift](skills/write-swift/SKILL.md) | Écrire, relire ou moderniser du Swift, notamment sa concurrence. |
+| [full-send](skills/full-send/SKILL.md) | Mener un changement jusqu’à une PR mergée, sans surveillance. |
+| [full-stop](skills/full-stop/SKILL.md) | Mener un changement jusqu’à une PR prête à merger, sans la merger. |
+| [sol-loop](skills/sol-loop/SKILL.md) | Faire relire un changement en boucle par un second modèle. |
+| [council](skills/council/SKILL.md) | Faire relire un changement par trois modèles de fournisseurs différents. |
+| [catch-up](skills/catch-up/SKILL.md) | Reprendre un ancien fil : abandonner le travail devenu inutile ou le remettre à jour. |
 
 ## Installation avec Skills CLI
 
@@ -101,7 +106,7 @@ Pour choisir parmi tous les skills, lancez `npx skills add FRFlo/skills`. Ajoute
 - [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) : security-audit.
 - [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) : les six skills Ponytail, sans doublons OpenClaw.
 - [Tsuzat/Edra](https://github.com/Tsuzat/Edra/tree/next/.agents/skills) : shadcn-svelte et tailwind-4-docs, branche `next`.
-- [t3dotgg/tstack](https://github.com/t3dotgg/tstack) : babysit-pr, file-pr, leaving-pr-comments, modernize et takeover.
+- [t3dotgg/tstack](https://github.com/t3dotgg/tstack) : babysit-pr, file-pr, leaving-pr-comments, modernize, takeover, full-send, full-stop, sol-loop, council et catch-up.
 - [heydamir/unslop](https://github.com/heydamir/unslop) : unslop, créé par [Damir Sokolovsky](https://github.com/heydamir), sous licence [CC BY 4.0](skills/unslop/LICENSE).
 
 Les révisions importées sont consignées dans [skills-sources.lock.json](skills-sources.lock.json). Le workflow [Actualiser les skills](.github/workflows/update-skills.yml) vérifie les sources chaque lundi à 6 h UTC et ouvre ou actualise une pull request si nécessaire. Il peut aussi être lancé manuellement depuis GitHub Actions. L’ouverture de pull requests par GitHub Actions doit être autorisée dans les paramètres du dépôt. Les chemins des skills et les licences à copier sont définis dans ce fichier JSON.

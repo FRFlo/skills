@@ -70,7 +70,12 @@
       "modernize",
       "leaving-pr-comments",
       "takeover",
-      "file-pr"
+      "file-pr",
+      "full-send",
+      "full-stop",
+      "sol-loop",
+      "council",
+      "catch-up"
     ],
     "path": "skills/{skill}",
     "licenses": [
