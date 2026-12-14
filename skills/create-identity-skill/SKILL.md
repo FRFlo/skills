@@ -11,6 +11,8 @@ An agent that does not know a product's identity invents one, different in each 
 
 **It is long work, and reading is most of it.** On a product with thirty screens, expect dozens of files opened and several rounds of questions. Stop in only two cases: to put a round of questions to the user, or because every pass is done. A sample, an incomplete table or an absent user are not reasons to hand back: take the next batch. If the session does have to end early, leave whole passes finished, questions included, and name the next one, so that "continue" is enough to resume from the coverage file.
 
+In Codex, suggest that the user start with `/goal`, with what counts as finished: it keeps the agent going where a plain request stops early. Example: `/goal Create this project's identity with create-identity-skill. Finished when the agreed batches are read, every pass is done and phase 7 is checked.` Choose the number of batches with the quota in mind.
+
 It produces four layers, each with one job:
 
 | Layer | Job | Loaded |

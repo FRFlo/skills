@@ -14,6 +14,8 @@ The evidence points the same way: in [Evaluating AGENTS.md](https://arxiv.org/ab
 
 **Restructuring is long work, and checking against the code is most of it.** A hundred old lines mean dozens of files opened. Stop in only two cases: to put a round of questions to the user, or because every group of the ledger is done. Lines left unexamined, a large file or an absent user are not reasons to hand back: take the next group. If the session does have to end early, leave whole groups finished rather than touch-ups everywhere, and name the next group, so that "continue" is enough to resume from the ledger.
 
+In Codex, suggest that the user start with `/goal`, with what counts as finished: it keeps the agent going where a plain request stops early. Example: `/goal Restructure the AGENTS.md files with create-agents-md. Finished when ledger.mjs --progress shows nothing left and --lost is explained.`
+
 ## The test for every line
 
 > Would a competent agent with this repository and its tools get this wrong without the line, and would the mistake be costly or noticed late?
