@@ -15,6 +15,7 @@ Ces skills en enchaînent d’autres. Ils se lancent explicitement, par exemple 
 | [motion-pass](skills/motion-pass/SKILL.md) | Les animations | `remove-`, `improve-`, `find-`, `review-animations`, `animate`, `choreograph`, `gestures`, etc. | `full-stop` |
 | [deep-review](skills/deep-review/SKILL.md) | Relire un changement important | `ponytail-review`, `security-audit`, `sol-loop` ou `council`, `receiving-code-review` | rapport |
 | [sweep](skills/sweep/SKILL.md) | Nettoyer un dépôt | `ponytail-audit`, `ponytail-debt`, `prune-tests`, `security-audit` | `full-stop`, une PR par lot |
+| [revive](skills/revive/SKILL.md) | Vieille PR ou vieux fil | `catch-up`, `takeover`, `modernize`, `leaving-pr-comments` | `full-stop` |
 
 ## Index
 

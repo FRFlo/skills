@@ -1,0 +1,5 @@
+interface:
+  display_name: "Revive"
+  short_description: "Pick up an old PR, branch or thread and bring it to a PR ready to merge, or drop it."
+policy:
+  allow_implicit_invocation: false
