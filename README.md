@@ -62,7 +62,6 @@ Ces skills en enchaînent d’autres. Ils se lancent explicitement, par exemple 
 | [shadcn-svelte](skills/shadcn-svelte/SKILL.md) | Gérer les composants et projets shadcn-svelte. |
 | [tailwind-4-docs](skills/tailwind-4-docs/SKILL.md) | Consulter la documentation et les usages de Tailwind CSS v4. |
 | [unslop](skills/unslop/SKILL.md) | Revoir et améliorer une interface pour lui donner une identité visuelle propre. |
-
 | [vocabulary](skills/vocabulary/SKILL.md) | Trouver le vocabulaire précis du design et des interfaces. |
 | [better-interface](skills/better-interface/SKILL.md) | Passer une interface en revue avec tous les skills `better-*` et rendre un seul rapport. |
 | [better-motion](skills/better-motion/SKILL.md) | Décider ce qui doit bouger et le construire avec des valeurs précises. |
@@ -72,6 +71,7 @@ Ces skills en enchaînent d’autres. Ils se lancent explicitement, par exemple 
 
 | Skill | Utilisation |
 | --- | --- |
+| [better-readme](skills/better-readme/SKILL.md) | Auditer et réécrire le README d’un projet. |
 | [commit](skills/commit/SKILL.md) | Créer des commits Git conventionnels. |
 | [create-agents-md](skills/create-agents-md/SKILL.md) | Créer, auditer et restructurer les fichiers `AGENTS.md` à partir du dépôt et des choix de l’utilisateur. |
 | [codebase-design](skills/codebase-design/SKILL.md) | Concevoir des interfaces de modules claires. |
@@ -128,6 +128,7 @@ Pour choisir parmi tous les skills, lancez `npx skills add FRFlo/skills`. Ajoute
 - [Tsuzat/Edra](https://github.com/Tsuzat/Edra/tree/next/.agents/skills) : shadcn-svelte et tailwind-4-docs, branche `next`.
 - [t3dotgg/tstack](https://github.com/t3dotgg/tstack) : babysit-pr, file-pr, leaving-pr-comments, modernize, takeover, full-send, full-stop, sol-loop, council et catch-up.
 - [heydamir/unslop](https://github.com/heydamir/unslop) : unslop, créé par [Damir Sokolovsky](https://github.com/heydamir), sous licence [CC BY 4.0](skills/unslop/LICENSE).
+- [tommy0103/better-readme-skill](https://github.com/tommy0103/better-readme-skill) : better-readme.
 
 Les révisions importées sont consignées dans [skills-sources.lock.json](skills-sources.lock.json). Le workflow [Actualiser les skills](.github/workflows/update-skills.yml) vérifie les sources chaque lundi à 6 h UTC et ouvre ou actualise une pull request si nécessaire. Il peut aussi être lancé manuellement depuis GitHub Actions. L’ouverture de pull requests par GitHub Actions doit être autorisée dans les paramètres du dépôt. Les chemins des skills et les licences à copier sont définis dans ce fichier JSON.
 
