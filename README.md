@@ -9,6 +9,7 @@ Ces skills en enchaînent d’autres. Ils se lancent explicitement, par exemple 
 | Combinaison | Pour quand | Skills combinés | Fin |
 | --- | --- | --- | --- |
 | [fix-send](skills/fix-send/SKILL.md) | Corriger un bug | `systematic-debugging`, `ponytail`, `karpathy-guidelines` | `full-send` |
+| [think-send](skills/think-send/SKILL.md) | Une fonctionnalité encore floue | `grilling`, `show-me`, `domain-modeling`, `codebase-design` | `full-send` |
 
 ## Index
 
