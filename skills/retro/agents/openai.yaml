@@ -1,0 +1,5 @@
+interface:
+  display_name: "Retro"
+  short_description: "Keep what this session taught, and update the project's onboarding files (AGENTS.md, DESIGN.md, identity skill, README) so they stay consistent."
+policy:
+  allow_implicit_invocation: false

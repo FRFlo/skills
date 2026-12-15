@@ -1,0 +1,5 @@
+interface:
+  display_name: "Fix Send"
+  short_description: "Find the root cause of a bug, fix it small and ship it unattended to a merged PR."
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Think Send"
+  short_description: "Settle a vague feature with questions up front, then ship it unattended to a merged PR."
+policy:
+  allow_implicit_invocation: false

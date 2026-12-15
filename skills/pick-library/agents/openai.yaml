@@ -1,0 +1,5 @@
+interface:
+  display_name: "Pick Library"
+  short_description: "Pick the library for a task from the owner's own preferences: interface, animation, forms, data, server, tooling and mobile."
+policy:
+  allow_implicit_invocation: false

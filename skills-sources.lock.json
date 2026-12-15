@@ -10,12 +10,10 @@
       "ask-sonner",
       "break-ui",
       "choreograph",
-      "emil-design-eng",
       "find-animation-opportunities",
       "gestures",
       "improve-animations",
       "mobile-native",
-      "pick-ui-library",
       "prototype",
       "remove-animations",
       "review-animations",
@@ -70,7 +68,11 @@
       "modernize",
       "leaving-pr-comments",
       "takeover",
-      "file-pr"
+      "full-send",
+      "full-stop",
+      "sol-loop",
+      "council",
+      "catch-up"
     ],
     "path": "skills/{skill}",
     "licenses": [
@@ -101,8 +103,6 @@
       "ponytail",
       "ponytail-audit",
       "ponytail-debt",
-      "ponytail-gain",
-      "ponytail-help",
       "ponytail-review"
     ],
     "path": "skills/{skill}",
@@ -113,7 +113,6 @@
   "https://github.com/Tsuzat/Edra.git": {
     "commit": "2b9b02599bb8775a3718defc70364101e656105d",
     "skills": [
-      "shadcn-svelte",
       "tailwind-4-docs"
     ],
     "path": ".agents/skills/{skill}",
@@ -133,7 +132,10 @@
       "build-design",
       "interface-review",
       "state-machine",
-      "explain-interface"
+      "explain-interface",
+      "better-interface",
+      "better-motion",
+      "better-ui"
     ],
     "path": "skills/{skill}",
     "licenses": [
