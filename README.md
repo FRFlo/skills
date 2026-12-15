@@ -88,8 +88,6 @@ Ces skills en enchaînent d’autres. Ils se lancent explicitement, par exemple 
 | [ponytail](skills/ponytail/SKILL.md) | Favoriser des solutions de code simples et ciblées. |
 | [ponytail-audit](skills/ponytail-audit/SKILL.md) | Auditer la qualité et les risques d’un dépôt. |
 | [ponytail-debt](skills/ponytail-debt/SKILL.md) | Recenser les raccourcis et la dette technique signalés. |
-| [ponytail-gain](skills/ponytail-gain/SKILL.md) | Présenter les gains mesurés par Ponytail. |
-| [ponytail-help](skills/ponytail-help/SKILL.md) | Consulter les commandes et niveaux de Ponytail. |
 | [ponytail-review](skills/ponytail-review/SKILL.md) | Examiner la qualité et les risques d’un changement. |
 | [security-audit](skills/security-audit/SKILL.md) | Auditer la sécurité du code et analyser les vulnérabilités. |
 | [self-learning](skills/self-learning/SKILL.md) | Transformer une méthode ou une découverte issue d'une session en skill réutilisable. |
@@ -123,7 +121,7 @@ Pour choisir parmi tous les skills, lancez `npx skills add FRFlo/skills`. Ajoute
 - [obra/superpowers](https://github.com/obra/superpowers) : receiving-code-review et systematic-debugging.
 - [index-how/vocabulary](https://github.com/index-how/vocabulary) : vocabulary.
 - [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) : security-audit.
-- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) : les six skills Ponytail, sans doublons OpenClaw.
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) : les quatre skills Ponytail conservés, sans doublons OpenClaw.
 - [Tsuzat/Edra](https://github.com/Tsuzat/Edra/tree/next/.agents/skills) : shadcn-svelte et tailwind-4-docs, branche `next`.
 - [t3dotgg/tstack](https://github.com/t3dotgg/tstack) : babysit-pr, file-pr, leaving-pr-comments, modernize, takeover, full-send, full-stop, sol-loop, council et catch-up.
 - [heydamir/unslop](https://github.com/heydamir/unslop) : unslop, créé par [Damir Sokolovsky](https://github.com/heydamir), sous licence [CC BY 4.0](skills/unslop/LICENSE).

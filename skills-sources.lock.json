@@ -105,8 +105,6 @@
       "ponytail",
       "ponytail-audit",
       "ponytail-debt",
-      "ponytail-gain",
-      "ponytail-help",
       "ponytail-review"
     ],
     "path": "skills/{skill}",
