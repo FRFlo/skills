@@ -55,7 +55,6 @@ Ces skills en enchaînent d’autres. Ils se lancent explicitement, par exemple 
 | [ask-sonner](skills/ask-sonner/SKILL.md) | Installer, utiliser et dépanner les notifications Sonner pour React. |
 | [break-ui](skills/break-ui/SKILL.md) | Tester une interface avec des données extrêmes et relever les problèmes. |
 | [designing-data-visualizations](skills/designing-data-visualizations/SKILL.md) | Choisir, concevoir et améliorer des graphiques et visualisations de données. |
-| [emil-design-eng](skills/emil-design-eng/SKILL.md) | Soigner les composants, animations et détails d'interface selon les principes d'Emil Kowalski. |
 | [mobile-native](skills/mobile-native/SKILL.md) | Adapter une application web aux usages et aux interactions mobiles. |
 | [pick-ui-library](skills/pick-ui-library/SKILL.md) | Choisir une bibliothèque frontend adaptée à un besoin ; invocation explicite. |
 | [prototype](skills/prototype/SKILL.md) | Créer et comparer plusieurs variantes d'une interface ; invocation explicite. |
@@ -115,7 +114,7 @@ Pour choisir parmi tous les skills, lancez `npx skills add FRFlo/skills`. Ajoute
 
 ## Sources
 
-- [emilkowalski/skills](https://github.com/emilkowalski/skills) : animate, animate-expo, animation-performance, animation-vocabulary, apple-design, ask-sonner, break-ui, choreograph, emil-design-eng, find-animation-opportunities, gestures, improve-animations, mobile-native, pick-ui-library, prototype, remove-animations, review-animations, write-swift et learn-taste.
+- [emilkowalski/skills](https://github.com/emilkowalski/skills) : animate, animate-expo, animation-performance, animation-vocabulary, apple-design, ask-sonner, break-ui, choreograph, find-animation-opportunities, gestures, improve-animations, mobile-native, pick-ui-library, prototype, remove-animations, review-animations, write-swift et learn-taste.
 - [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) : karpathy-guidelines.
 - [kulaxyz/self-learning-skills](https://github.com/kulaxyz/self-learning-skills) : self-learning.
 - [ali-kassir-phd/designing-data-visualizations](https://github.com/ali-kassir-phd/designing-data-visualizations) : designing-data-visualizations.

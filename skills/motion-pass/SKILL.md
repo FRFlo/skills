@@ -23,8 +23,8 @@ explicit "full stop" request. With no scope named, ask which screen or flow.
 5. **Check the diff** with `review-animations` and fix what it blocks.
 6. **Ship** with `full-stop`. Say what to try by hand: the user judges the feel.
 
-References for values and taste: `better-motion`, `apple-design`,
-`emil-design-eng`. Where they disagree, the project's own convention wins, then
+References for values and taste: `better-motion` and `apple-design`. Where
+they disagree, the project's own convention wins, then
 `review-animations`. Do not commit the plan files unless the user wants them.
 
 ## Running the skills
