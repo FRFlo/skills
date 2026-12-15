@@ -114,7 +114,6 @@
   "https://github.com/Tsuzat/Edra.git": {
     "commit": "2b9b02599bb8775a3718defc70364101e656105d",
     "skills": [
-      "shadcn-svelte",
       "tailwind-4-docs"
     ],
     "path": ".agents/skills/{skill}",

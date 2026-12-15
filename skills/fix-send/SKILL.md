@@ -19,7 +19,7 @@ request. With no bug described, ask which one.
 
 If the cause cannot be reproduced or shown, do not ship a guess: ask.
 
-Use these when the bug is in their area: `write-swift`, `shadcn-svelte`,
+Use these when the bug is in their area: `write-swift`,
 `tailwind-4-docs`, `ask-sonner`, `animate-expo`, `animation-performance`.
 
 ## Running the skills

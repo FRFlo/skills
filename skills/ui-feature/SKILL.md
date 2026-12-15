@@ -83,7 +83,7 @@ toggle and plan files, unless the user wants one kept. Then take it to a PR with
 `full-stop`, with before and after screenshots and a note of what to try by
 hand, since the user judges the feel. One feature, one PR.
 
-Use these when the stack calls for them: `shadcn-svelte`, `tailwind-4-docs`,
+Use these when the stack calls for them: `tailwind-4-docs`,
 `ask-sonner`, `designing-data-visualizations` for any chart, `write-swift` for a
 native app.
 
