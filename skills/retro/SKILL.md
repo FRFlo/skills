@@ -29,6 +29,7 @@ file that already owns that kind of knowledge, never into a new parallel one.
    | A standing rule for agents | `AGENTS.md`, in the folder it concerns | `create-agents-md` in add mode |
    | A procedure | a project skill | `self-learning`, updating an existing skill before creating one |
    | A fact readers need (setup, commands, behaviour) | the README | `better-readme` |
+   | How onboarding itself should work | the onboarding skill concerned | see "When the lesson is about a skill" |
 
 4. **Reconcile before writing.** For every lesson, look in the other files:
    - Is it already said elsewhere? Keep one source of truth and make the others
@@ -46,6 +47,24 @@ file that already owns that kind of knowledge, never into a new parallel one.
 
 Record each lesson once. When the session taught nothing worth keeping and
 nothing is out of date, say so and write nothing.
+
+## When the lesson is about a skill
+
+Sometimes the correction is about the method, not the project: the user changed
+how `AGENTS.md`, the identity or the README should be written. Then the skill
+is the home, with two cases:
+
+- **Maintained in this repository** (`create-agents-md`, `create-identity-skill`,
+  `onboard`, `retro`): edit it with the user's approval. Afterwards check that
+  the skills that route to it still describe it truly: the table above, the
+  modes the others name, `onboard` and the README row.
+- **Synced from upstream** (`better-readme`, `learn-taste`, `self-learning`, or
+  any skill listed in `skills-sources.lock.json`) **or installed from
+  elsewhere**: never edit the copy, since the next sync or reinstall erases the
+  change. Write the project's variant where it survives, in `AGENTS.md`, and
+  offer the change to the upstream repository.
+
+Only edit a skill whose source folder is in the repository you are working in.
 
 ## Running the skills
 
