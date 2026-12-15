@@ -29,7 +29,7 @@ Then apply this rule everywhere below:
   would have chosen: radii, easing, durations, press scale, spacing, copy tone,
   file layout, naming, tests, commit and PR format.
 - **Reuse before adding.** Use the components and the libraries the project
-  already has. Run `pick-ui-library` only when the project has none for the job.
+  already has. Run `pick-library` only when the project has none for the job.
 - **Say what you follow.** Open with five lines at most naming the conventions
   you found and will follow. Put them in the PR description too.
 - **Conflicts are questions.** When two conventions disagree, or one disagrees

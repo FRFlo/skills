@@ -54,7 +54,6 @@ Ces skills en enchaînent d’autres. Ils se lancent explicitement, par exemple 
 | [break-ui](skills/break-ui/SKILL.md) | Tester une interface avec des données extrêmes et relever les problèmes. |
 | [designing-data-visualizations](skills/designing-data-visualizations/SKILL.md) | Choisir, concevoir et améliorer des graphiques et visualisations de données. |
 | [mobile-native](skills/mobile-native/SKILL.md) | Adapter une application web aux usages et aux interactions mobiles. |
-| [pick-ui-library](skills/pick-ui-library/SKILL.md) | Choisir une bibliothèque frontend adaptée à un besoin ; invocation explicite. |
 | [prototype](skills/prototype/SKILL.md) | Créer et comparer plusieurs variantes d'une interface ; invocation explicite. |
 | [shadcn-svelte](skills/shadcn-svelte/SKILL.md) | Gérer les composants et projets shadcn-svelte. |
 | [tailwind-4-docs](skills/tailwind-4-docs/SKILL.md) | Consulter la documentation et les usages de Tailwind CSS v4. |
@@ -69,6 +68,7 @@ Ces skills en enchaînent d’autres. Ils se lancent explicitement, par exemple 
 | Skill | Utilisation |
 | --- | --- |
 | [better-readme](skills/better-readme/SKILL.md) | Auditer et réécrire le README d’un projet. |
+| [pick-library](skills/pick-library/SKILL.md) | Choisir la bibliothèque d’un besoin parmi tes préférences ; invocation explicite. |
 | [commit](skills/commit/SKILL.md) | Créer des commits Git conventionnels. |
 | [create-agents-md](skills/create-agents-md/SKILL.md) | Créer, auditer et restructurer les fichiers `AGENTS.md` à partir du dépôt et des choix de l’utilisateur. |
 | [codebase-design](skills/codebase-design/SKILL.md) | Concevoir des interfaces de modules claires. |
@@ -110,7 +110,7 @@ Pour choisir parmi tous les skills, lancez `npx skills add FRFlo/skills`. Ajoute
 
 ## Sources
 
-- [emilkowalski/skills](https://github.com/emilkowalski/skills) : animate, animate-expo, animation-performance, animation-vocabulary, apple-design, ask-sonner, break-ui, choreograph, find-animation-opportunities, gestures, improve-animations, mobile-native, pick-ui-library, prototype, remove-animations, review-animations, write-swift et learn-taste.
+- [emilkowalski/skills](https://github.com/emilkowalski/skills) : animate, animate-expo, animation-performance, animation-vocabulary, apple-design, ask-sonner, break-ui, choreograph, find-animation-opportunities, gestures, improve-animations, mobile-native, prototype, remove-animations, review-animations, write-swift et learn-taste.
 - [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) : karpathy-guidelines.
 - [kulaxyz/self-learning-skills](https://github.com/kulaxyz/self-learning-skills) : self-learning.
 - [ali-kassir-phd/designing-data-visualizations](https://github.com/ali-kassir-phd/designing-data-visualizations) : designing-data-visualizations.
@@ -125,7 +125,7 @@ Pour choisir parmi tous les skills, lancez `npx skills add FRFlo/skills`. Ajoute
 - [heydamir/unslop](https://github.com/heydamir/unslop) : unslop, créé par [Damir Sokolovsky](https://github.com/heydamir), sous licence [CC BY 4.0](skills/unslop/LICENSE).
 - [tommy0103/better-readme-skill](https://github.com/tommy0103/better-readme-skill) : better-readme.
 
-Les autres skills (`commit`, `create-agents-md`, `create-identity-skill` et les combinaisons) sont écrits dans ce dépôt : la synchronisation ne les touche pas.
+Les autres skills (`commit`, `create-agents-md`, `create-identity-skill`, `pick-library` et les combinaisons) sont écrits dans ce dépôt : la synchronisation ne les touche pas.
 
 Les révisions importées sont consignées dans [skills-sources.lock.json](skills-sources.lock.json). Le workflow [Actualiser les skills](.github/workflows/update-skills.yml) vérifie les sources chaque lundi à 6 h UTC et ouvre ou actualise une pull request si nécessaire. Il peut aussi être lancé manuellement depuis GitHub Actions. L’ouverture de pull requests par GitHub Actions doit être autorisée dans les paramètres du dépôt. Les chemins des skills et les licences à copier sont définis dans ce fichier JSON.
 
