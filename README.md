@@ -72,7 +72,7 @@ Ces skills en enchaînent d’autres. Ils se lancent explicitement, par exemple 
 | [create-agents-md](skills/create-agents-md/SKILL.md) | Créer, auditer et restructurer les fichiers `AGENTS.md` à partir du dépôt et des choix de l’utilisateur. |
 | [codebase-design](skills/codebase-design/SKILL.md) | Concevoir des interfaces de modules claires. |
 | [domain-modeling](skills/domain-modeling/SKILL.md) | Clarifier les concepts et le vocabulaire métier. |
-| [file-pr](skills/file-pr/SKILL.md) | Préparer une pull request concise. |
+| [file-pr](skills/file-pr/SKILL.md) | Ouvrir une pull request claire ou actualiser la description d’une PR ouverte. |
 | [grilling](skills/grilling/SKILL.md) | Mettre à l’épreuve un plan ou une décision. |
 | [prune-tests](skills/prune-tests/SKILL.md) | Repérer les tests fragiles ou sans comportement utile. |
 | [receiving-code-review](skills/receiving-code-review/SKILL.md) | Évaluer les retours de revue avant de les appliquer. |

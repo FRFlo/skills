@@ -1,130 +1,26 @@
 ---
 name: file-pr
-description: File a concise pull request. Use when the user asks to file, open, or create a PR.
+description: File a clear pull request, or update the description of one that is already open. Use when the user asks to file, open, create or update a PR, or to refresh its description.
 ---
 
 # File PR
 
-Before filing, check whether a PR for this branch already exists. Review the
-diff locally against the base branch (usually `origin/main`) to make sure its
-contents match the goal.
+A pull request description is read by someone who was not in the session. It
+says what was wrong, what changed for people, and how it was proven, in as few
+lines as the change allows.
 
-PR titles usually become commit messages, so follow the repository's title
-conventions. Look at recently merged PRs and Git history for examples. Prefer a
-concise, human-readable title that explains why the change matters:
+This skill has two modes: **file** a new PR, or **update** one that exists.
+Check first whether a PR already exists for the branch: if it does, update it,
+never open a second one.
 
-BAD
+## Writing the description
 
-> ❌ perf(server): negotiate permessage-deflate on the websocket
+Write in the language of the repository: look at `git log` and at recently
+merged PRs, and follow them. Name the headings in that language.
 
-GOOD
-
-> ✅ perf(server): cut websocket frame size by 70%+ with gzipping
-
-Open the description with a simple explanation of the problem based on the
-user's original prompt, then briefly explain the solution. Do not lead with an
-implementation inventory:
-
-BAD
-
-> ❌ Removed implicit workspace carry-over from every "new thread" entry point (cmd+n / cmd+shift+o, sidebar v1/v2 buttons, command palette). New threads inherit only the project from context; branch, worktree, and env mode always come from the configured defaults. Deleted buildContextualThreadOptions, startNewThreadInProjectFromContext, and the v1 sidebar's seed-context machinery.
-
-GOOD
-
-> ✅ My "new worktree" default was ignored when starting new threads on existing worktrees. Super unintuitive. Now your preferences always apply.
-
-Include a brief Verification section stating how you proved the change (repro
-command output, temporary test run before cleanup, scenario run, or
-before/after captures). When no permanent test cleared the repo's bar, write
-`Tests kept: none` and show the proof instead.
-
-End the description with the model name and harness that made the changes, for
-example `Created with <model> in <harness>.` Include subagent models that wrote
-part of the change. Use the human-readable model name reported by the harness,
-runtime info, or model catalog rather than a raw slug. Treat models reported by
-the harness as public by default; do not omit or replace a known model name
-because it is newer than your training cutoff or unfamiliar. Use the harness
-name alone only when the harness does not expose a model identity, and never
-substitute another model's name.
-
-Before submission, check the title, description, quotes, and attachments for
-secrets and private details.
-
-Open a real PR rather than a draft so review bots run. If `gh pr create` fails
-because the GraphQL rate limit is used up, open it through REST with
-`gh api repos/<owner>/<repo>/pulls -f title=... -f head=... -f base=... -F body=@<file>`. If the user also asked
-to babysit it, continue with the `babysit-pr` skill.
-
-Do not post a follow-up PR comment unless it serves the user's request. When a
-comment is needed, use the `leaving-pr-comments` skill.
-
-## Commits
-
-Before filing, make sure the branch's commits follow the rules below.
-
-Create commits following [Conventional Commits 1.0](https://www.conventionalcommits.org/en/v1.0.0/).
-
-### Workflow
-
-1. Read the state: `git status`, `git diff` (staged and unstaged) and `git log -10 --format=%s`.
-2. Split into atomic commits, as precise as possible: one commit = one logical change, even when a single file holds several. Split at the level of individual changes (hunks, even lines), not files: stage with `git add -p` (or `git add -e` to split a hunk) and review `git diff --cached` before each commit to check it contains only that change. Never `git add -A` or a blind `git add <file>`.
-   - Keep different types apart (a fix, a refactor and a test do not belong together).
-   - Each commit must stand on its own: the code builds and tests pass at every step.
-   - Keep a change and its test in the same commit.
-3. Do not stage secrets (`.env`, keys, credentials) or generated files; warn the user if they ask for it.
-4. Write the message, commit, then verify with `git log -1 --stat`.
-
-### Format
-
-```
-<type>(<scope>)<!>: <description>
-
-<optional body>
-
-<optional footer>
-```
-
-#### Types
-
-| Type | Use |
-| --- | --- |
-| `feat` | New feature |
-| `fix` | Bug fix |
-| `docs` | Documentation only |
-| `style` | Formatting with no effect on code |
-| `refactor` | Restructuring without behavior change |
-| `perf` | Performance improvement |
-| `test` | Adding or fixing tests |
-| `build` | Build system, dependencies |
-| `ci` | Continuous integration configuration |
-| `chore` | Maintenance touching neither source nor tests |
-| `revert` | Reverting a commit |
-
-#### Rules
-
-- **Language**: write the description and body in the language of the repository's recent commits (check `git log`); the type and scope stay as they appear in the history. If the history gives no signal (new repository, mixed languages), use the language of the repository itself (README, docs, comments). Do not switch to the user's language.
-- **Scope**: optional, a short name of the module, package or skill touched; reuse scopes already present in the history.
-- **Description**: imperative mood (or the form used in the history), no initial capital, no trailing period, first line at most 72 characters. Prefer a concise, human-readable line that says why the change matters, not which files changed (see below).
-- **Body**: write one for every commit that is more than trivial (see below). Separated from the description by a blank line, wrapped at 72 columns.
-- **Breaking change**: `!` after the type or scope, and/or a `BREAKING CHANGE: <explanation>` footer.
-- **References**: in the footer, e.g. `Closes #123`.
-- Several types fit the same diff? Split into several commits instead of picking one.
-
-#### Writing the description and body
-
-Commit messages are read in `git log`, `git blame` and release notes long after the diff is forgotten. Write for that reader.
-
-Make the description state the outcome, not the mechanism:
-
-BAD
-
-> ❌ perf(server): negotiate permessage-deflate on the websocket
-
-GOOD
-
-> ✅ perf(server): cut websocket frame size by 70%+ with gzipping
-
-Open the body with a simple explanation of the problem, based on the user's original request when there is one, then briefly explain the solution and any non-obvious decision or trade-off. Do not lead with an implementation inventory; the diff already shows what changed.
+Open with the problem as the user would describe it, based on their original
+request, then say what the change does in one sentence. Do not lead with an
+inventory of what changed: the diff shows that.
 
 BAD
 
@@ -132,39 +28,84 @@ BAD
 
 GOOD
 
-> ✅ The "new worktree" default was ignored when starting new threads on existing worktrees, which was very unintuitive. New threads now always use the configured defaults.
+> ✅ My "new worktree" default was ignored when starting new threads on existing worktrees. Super unintuitive. Now your preferences always apply.
 
-Trivial commits (typo, formatting, version bump) may skip the body. When a change was verified, say how in a line of the body (repro command, test run, before/after).
+Use one heading per element below, and only the ones that apply. Leave a
+section out rather than write "None". The length follows the size of the
+change: a small fix is a few lines, a large PR earns more, and nothing is
+padded to look complete.
 
-Before committing, check the message for secrets and private details.
+| Heading | Put there | When |
+| --- | --- | --- |
+| Problem | What was wrong, from the user's side | Always |
+| Solution | What the change does, in one sentence | Always |
+| What changes for users | What they will see or do differently | The change is visible to them; for an internal change, say it is not |
+| Decisions and trade-offs | The non-obvious choices, with what was rejected and why | A choice a reviewer could reasonably question |
+| Before and after | An image or a short video of each state | Any change to an interface |
+| Breaking changes | What users or developers must now do, step by step | Something stops working as before |
+| Risks and rollback | What could break, who is affected, how to undo it | Data, migrations, authentication, shared code or anything hard to reverse |
+| Verification | How the change was proven: command and output, reproduction before and after, scenario played. Say what was not verified. Write `Tests kept: none` when no permanent test cleared the repository's bar | Any change of behavior |
+| Related issues | `Closes #123` to close at merge, `Refs #123` to keep it open | An issue exists |
+| Credits | The people whose work this builds on, with a link to the original PR | The work continues someone else's |
 
-#### Examples
+Credit people with verified identities, never guessed emails. Do not add a line
+about the model or the tool that wrote the change.
 
-```
-feat(auth): add magic link sign-in
-```
+## The title
 
-```
-fix(api): stop returning 500 on empty query parameters
+Follow Conventional Commits: `type(scope): result`. Reuse the types and scopes
+that recent merged PRs use. Put the result for people first, not the mechanism:
 
-Requests with `?page=` and no value crashed the pagination parser, so
-clients saw a server error instead of the first page. Empty values are
-now treated as absent and fall back to the defaults.
+BAD
 
-Verified with `curl '/items?page='`: now 200 with the first page.
+> ❌ perf(server): negotiate permessage-deflate on the websocket
 
-Closes #42
-```
+GOOD
 
-```
-refactor(config)!: rename `timeout` to `timeoutMs`
+> ✅ perf(server): cut websocket frame size by 70%+ with gzipping
 
-BREAKING CHANGE: the `timeout` option is no longer recognized.
-```
+The title often becomes the commit message at merge, so it must read well in
+`git log`.
 
-### Safeguards
+## Filing a new PR
 
-- Pass the message with a heredoc to preserve line breaks.
-- Never use `--no-verify`, `--amend` on an already pushed commit, or `push --force` without an explicit request.
-- If a pre-commit hook fails, fix the cause and create a **new** commit.
-- Do not push unless asked.
+1. Review the diff against the base branch (usually `origin/main`) and check
+   that it matches the goal.
+2. Make sure the commits follow the `commit` skill. Do not rewrite history that
+   is already pushed unless asked.
+3. Write the title and the description as above, and prove the change before
+   writing the Verification section, never after.
+4. Check the title, the description, the quotes and the attachments for secrets
+   and private details.
+5. Open a real PR, not a draft, so review bots run. If `gh pr create` fails
+   because the GraphQL rate limit is used up, use REST:
+   `gh api repos/<owner>/<repo>/pulls -f title=... -f head=... -f base=... -F body=@<file>`.
+6. If the user also asked to babysit it, continue with `babysit-pr`.
+
+## Updating an open PR
+
+Use it when pushes have changed what the PR does, when review changed the plan,
+or when the user asks for a fresh description.
+
+1. **Read the live PR**: title, description, base, commits, diff against the base,
+   open review threads and check results. Never rewrite from memory.
+2. **Compare the description with what the PR now does.** Correct what became
+   false, add the sections that now apply, and remove only what no longer does.
+3. **Keep what people wrote.** Text added by the author or by a reviewer, and
+   blocks added by other tools (a council table, a review line), stay as they
+   are. If one of them is now wrong, fix it with the smallest edit and list it
+   in your report.
+4. **Change the title only when it is no longer true**, meaning the result it
+   announces no longer matches the change. Say so in your report.
+5. **Touch nothing else**: not the draft state, the base branch, labels,
+   reviewers or auto-merge.
+6. Check the same secrets and private details as when filing, save the new
+   description, then read the PR again to confirm it was saved.
+
+Report what you changed in the description in two or three lines, and why.
+
+## Comments
+
+Do not post a follow-up comment unless it serves the user's request, and do not
+announce a description update in one. When a comment is needed, use the
+`leaving-pr-comments` skill.
