@@ -120,15 +120,15 @@ Pour choisir parmi tous les skills, lancez `npx skills add FRFlo/skills`. Ajoute
 - [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) : security-audit.
 - [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) : les quatre skills Ponytail conservés, sans doublons OpenClaw.
 - [Tsuzat/Edra](https://github.com/Tsuzat/Edra/tree/next/.agents/skills) : tailwind-4-docs, branche `next`.
-- [t3dotgg/tstack](https://github.com/t3dotgg/tstack) : babysit-pr, file-pr, leaving-pr-comments, modernize, takeover, full-send, full-stop, sol-loop, council et catch-up.
+- [t3dotgg/tstack](https://github.com/t3dotgg/tstack) : babysit-pr, leaving-pr-comments, modernize, takeover, full-send, full-stop, sol-loop, council et catch-up.
 - [heydamir/unslop](https://github.com/heydamir/unslop) : unslop, créé par [Damir Sokolovsky](https://github.com/heydamir), sous licence [CC BY 4.0](skills/unslop/LICENSE).
 - [tommy0103/better-readme-skill](https://github.com/tommy0103/better-readme-skill) : better-readme.
 
-Les autres skills (`commit`, `create-agents-md`, `create-identity-skill`, `pick-library` et les combinaisons) sont écrits dans ce dépôt : la synchronisation ne les touche pas.
+Les autres skills (`commit`, `file-pr`, `create-agents-md`, `create-identity-skill`, `pick-library` et les combinaisons) sont écrits dans ce dépôt : la synchronisation ne les touche pas.
 
 Les révisions importées sont consignées dans [skills-sources.lock.json](skills-sources.lock.json). Le workflow [Actualiser les skills](.github/workflows/update-skills.yml) vérifie les sources chaque lundi à 6 h UTC et ouvre ou actualise une pull request si nécessaire. Il peut aussi être lancé manuellement depuis GitHub Actions. L’ouverture de pull requests par GitHub Actions doit être autorisée dans les paramètres du dépôt. Les chemins des skills et les licences à copier sont définis dans ce fichier JSON.
 
-La synchronisation remplace entièrement les dossiers des skills suivis par leur contenu amont ; les modifications locales dans ces dossiers doivent donc être proposées aux dépôts d'origine, sauf les renvois vers des skills absents, que [adapt-mentions.sh](scripts/adapt-mentions.sh) corrige après chaque synchronisation, et `file-pr`, qui embarque le contenu du skill `commit`. Son correctif [patches/file-pr.patch](patches/file-pr.patch) est généré par [build-file-pr-patch.sh](scripts/build-file-pr-patch.sh) : le workflow de synchronisation le reconstruit sur la version amont, et le workflow [Actualiser le patch de file-pr](.github/workflows/update-patches.yml) ouvre une pull request dès que `skills/commit/SKILL.md` change. Ne modifiez donc pas `file-pr` à la main : changez `commit`.
+La synchronisation remplace entièrement les dossiers des skills suivis par leur contenu amont ; les modifications locales dans ces dossiers doivent donc être proposées aux dépôts d'origine, sauf les renvois vers des skills absents, que [adapt-mentions.sh](scripts/adapt-mentions.sh) corrige après chaque synchronisation.
 
 ## Utilisation
 
