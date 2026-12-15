@@ -45,10 +45,10 @@ Ces skills en enchaînent d’autres. Ils se lancent explicitement, par exemple 
 | [better-writing](skills/better-writing/SKILL.md) | Rédiger et relire les textes d’interface. |
 | [build-design](skills/build-design/SKILL.md) | Construire une interface à partir d’une maquette ou d’une image. |
 | [create-identity-skill](skills/create-identity-skill/SKILL.md) | Faire choisir l’identité d’un projet à l’utilisateur, puis la fixer : `DESIGN.md`, skill d’identité et règles de lint. |
-| [explain-interface](skills/explain-interface/SKILL.md) | Expliquer la construction d’une interface ou d’un effet visuel. |
-| [interface-review](skills/interface-review/SKILL.md) | Repérer les régressions d’interface dans un changement. |
-| [learn-taste](skills/learn-taste/SKILL.md) | Conserver les corrections et préférences de design d’un projet. |
-| [state-machine](skills/state-machine/SKILL.md) | Afficher et explorer les différents états d’un composant. |
+| [explain-interface](skills/explain-interface/SKILL.md) | Expliquer la construction d’une interface ou d’un effet visuel ; invocation explicite. |
+| [interface-review](skills/interface-review/SKILL.md) | Repérer les régressions d’interface dans un changement ; invocation explicite. |
+| [learn-taste](skills/learn-taste/SKILL.md) | Conserver les corrections et préférences de design d’un projet ; invocation explicite. |
+| [state-machine](skills/state-machine/SKILL.md) | Afficher et explorer les différents états d’un composant ; invocation explicite. |
 | [apple-design](skills/apple-design/SKILL.md) | Appliquer au web les principes d'interface et de mouvement inspirés d'Apple. |
 | [ask-sonner](skills/ask-sonner/SKILL.md) | Installer, utiliser et dépanner les notifications Sonner pour React. |
 | [break-ui](skills/break-ui/SKILL.md) | Tester une interface avec des données extrêmes et relever les problèmes. |
@@ -124,6 +124,8 @@ Pour choisir parmi tous les skills, lancez `npx skills add FRFlo/skills`. Ajoute
 - [t3dotgg/tstack](https://github.com/t3dotgg/tstack) : babysit-pr, file-pr, leaving-pr-comments, modernize, takeover, full-send, full-stop, sol-loop, council et catch-up.
 - [heydamir/unslop](https://github.com/heydamir/unslop) : unslop, créé par [Damir Sokolovsky](https://github.com/heydamir), sous licence [CC BY 4.0](skills/unslop/LICENSE).
 - [tommy0103/better-readme-skill](https://github.com/tommy0103/better-readme-skill) : better-readme.
+
+Les autres skills (`commit`, `create-agents-md`, `create-identity-skill` et les combinaisons) sont écrits dans ce dépôt : la synchronisation ne les touche pas.
 
 Les révisions importées sont consignées dans [skills-sources.lock.json](skills-sources.lock.json). Le workflow [Actualiser les skills](.github/workflows/update-skills.yml) vérifie les sources chaque lundi à 6 h UTC et ouvre ou actualise une pull request si nécessaire. Il peut aussi être lancé manuellement depuis GitHub Actions. L’ouverture de pull requests par GitHub Actions doit être autorisée dans les paramètres du dépôt. Les chemins des skills et les licences à copier sont définis dans ce fichier JSON.
 
