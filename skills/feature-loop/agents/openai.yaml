@@ -1,5 +1,0 @@
-interface:
-  display_name: "Feature Loop"
-  short_description: "Build a feature or an addition with the user in the loop: one decision per round, the right skill for each step, a checkpoint after every round."
-policy:
-  allow_implicit_invocation: false
