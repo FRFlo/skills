@@ -1,0 +1,5 @@
+interface:
+  display_name: "UI Feature"
+  short_description: "Build an interface feature end to end, in the project's own conventions: build it, finish it, animate it, then leave one PR ready to merge."
+policy:
+  allow_implicit_invocation: false

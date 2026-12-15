@@ -10,9 +10,7 @@ Ces skills en enchaînent d’autres. Ils se lancent explicitement, par exemple 
 | --- | --- | --- | --- |
 | [fix-send](skills/fix-send/SKILL.md) | Corriger un bug | `systematic-debugging`, `ponytail`, `karpathy-guidelines` | `full-send` |
 | [think-send](skills/think-send/SKILL.md) | Une fonctionnalité encore floue | `grilling`, `show-me`, `domain-modeling`, `codebase-design` | `full-send` |
-| [ui-new](skills/ui-new/SKILL.md) | Un nouvel écran | `build-design`, `prototype`, `pick-ui-library`, `state-machine` | `full-stop` |
-| [ui-pass](skills/ui-pass/SKILL.md) | Finir un écran existant | `break-ui`, `better-interface` et les `better-*`, `mobile-native`, `unslop`, `interface-review` | `full-stop` |
-| [motion-pass](skills/motion-pass/SKILL.md) | Les animations | `remove-`, `improve-`, `find-`, `review-animations`, `animate`, `choreograph`, `gestures`, etc. | `full-stop` |
+| [ui-feature](skills/ui-feature/SKILL.md) | Une fonctionnalité d’interface, avec `ui-feature animations` pour les seules animations | `build-design`, `prototype`, `state-machine`, `break-ui`, `better-interface`, `interface-review`, `remove-`, `improve-`, `review-animations`, `animate`, etc. | `full-stop`, une seule PR |
 | [deep-review](skills/deep-review/SKILL.md) | Relire un changement important | `ponytail-review`, `security-audit`, `sol-loop` ou `council`, `receiving-code-review` | rapport |
 | [sweep](skills/sweep/SKILL.md) | Nettoyer un dépôt | `ponytail-audit`, `ponytail-debt`, `prune-tests`, `security-audit` | `full-stop`, une PR par lot |
 | [revive](skills/revive/SKILL.md) | Vieille PR ou vieux fil | `catch-up`, `takeover`, `modernize`, `leaving-pr-comments` | `full-stop` |

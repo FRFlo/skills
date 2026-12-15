@@ -1,5 +1,0 @@
-interface:
-  display_name: "Motion Pass"
-  short_description: "Remove, fix and add animations in an app, then leave a PR ready to merge."
-policy:
-  allow_implicit_invocation: false

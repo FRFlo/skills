@@ -23,7 +23,7 @@ starts once the user has confirmed the decisions.
 5. **Build and ship** with `full-send`, writing the code under `ponytail` and
    `karpathy-guidelines`.
 
-When the feature is mostly a screen, use `ui-new`: taste needs the user's eyes
+When the feature is mostly a screen, use `ui-feature`: taste needs the user's eyes
 before a merge.
 
 ## Running the skills
