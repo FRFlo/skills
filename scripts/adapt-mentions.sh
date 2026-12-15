@@ -32,3 +32,11 @@ done
 # The superpowers skills are not part of this collection.
 sub systematic-debugging 'Use the `superpowers:test-driven-development` skill for writing proper failing tests' 'Write a proper failing test first'
 sub systematic-debugging 'Use the `superpowers:verification-before-completion` skill before claiming success' 'Run the verification again and read its output before claiming success'
+
+# file-pr writes the description and adds no line about the model or the tool.
+for skill in full-send full-stop; do
+  file="$skill/SKILL.md"
+  [[ -f "$file" ]] || continue
+  perl -0pi -e 's/with a short problem\/fix summary, a Verification note\n(\s+)\(`Tests kept: none` is fine\), and your model\/harness blurb\./with a description written by `file-pr` (a Verification\n$1note, `Tests kept: none` is fine)./' "$file"
+done
+sub sol-loop 'add above the model blurb:' 'add at the end of the description:'

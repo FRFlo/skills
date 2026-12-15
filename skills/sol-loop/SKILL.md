@@ -85,7 +85,7 @@ each old ID as `resolved` or `still open: <reason>`.
   the user decide. Hitting the round limit is not approval.
 
 Do not push during the loop. Push after approval only if asked. When pushing to
-a PR, add above the model blurb:
+a PR, add at the end of the description:
 
 `Reviewed with sol-loop: <N> rounds with <model display name>. Verdict: approved.`
 

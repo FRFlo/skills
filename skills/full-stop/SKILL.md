@@ -25,8 +25,8 @@ merge it.
    or running the app for UI/runtime work). Delete temporary repro tests unless
    they clear the repo's testing bar.
 3. **Open the PR:** Rebase onto the latest default branch and open a real PR
-   (not a draft) with a short problem/fix summary, a Verification note
-   (`Tests kept: none` is fine), and your model/harness blurb. Attach
+   (not a draft) with a description written by `file-pr` (a Verification
+   note, `Tests kept: none` is fine). Attach
    screenshots when they help and you have a way to upload them.
 4. **Babysit to ready:** Once the PR is filed, use `babysit-pr`
    (`watch_pull_request` in T3 Code) to monitor CI and review bots. Prove any
