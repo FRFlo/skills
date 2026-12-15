@@ -10,6 +10,7 @@ Ces skills en enchaînent d’autres. Ils se lancent explicitement, par exemple 
 | --- | --- | --- | --- |
 | [fix-send](skills/fix-send/SKILL.md) | Corriger un bug | `systematic-debugging`, `ponytail`, `karpathy-guidelines` | `full-send` |
 | [think-send](skills/think-send/SKILL.md) | Une fonctionnalité encore floue | `grilling`, `show-me`, `domain-modeling`, `codebase-design` | `full-send` |
+| [feature-loop](skills/feature-loop/SKILL.md) | Une fonctionnalité à construire avec toi, tour par tour | `grilling`, `domain-modeling`, `codebase-design`, `show-me`, `build-design`, `prototype`, `state-machine`, `ponytail`, `systematic-debugging`, `ponytail-review` | tu choisis : local, `file-pr` ou `full-stop` |
 | [ui-new](skills/ui-new/SKILL.md) | Un nouvel écran | `build-design`, `prototype`, `pick-ui-library`, `state-machine` | `full-stop` |
 | [ui-pass](skills/ui-pass/SKILL.md) | Finir un écran existant | `break-ui`, `better-interface` et les `better-*`, `mobile-native`, `unslop`, `interface-review` | `full-stop` |
 | [motion-pass](skills/motion-pass/SKILL.md) | Les animations | `remove-`, `improve-`, `find-`, `review-animations`, `animate`, `choreograph`, `gestures`, etc. | `full-stop` |
