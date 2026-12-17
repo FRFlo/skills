@@ -100,6 +100,7 @@ Ces skills en enchaînent d’autres. Ils se lancent explicitement, par exemple 
 
 | Skill | Utilisation |
 | --- | --- |
+| [prompt-astra](skills/prompt-astra/SKILL.md) | Transformer une demande en prompt Astra/Codex prêt à coller, avec un résultat vérifiable et des limites claires. |
 | [guided-request](skills/guided-request/SKILL.md) | Encadrer n’importe quelle demande : poser d’un coup toutes les questions utiles dès qu’il y en a, toujours suivre tes réponses, travailler seul entre deux ; invocation explicite. |
 | [write-email](skills/write-email/SKILL.md) | Rédiger un email ou une réponse prête à envoyer, avec un objet et un but clair. |
 
