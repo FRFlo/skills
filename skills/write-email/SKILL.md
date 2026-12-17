@@ -35,8 +35,8 @@ detail the user can easily fill in, leave a visible placeholder such as
   "Devis". Keep the `Re:` subject when replying.
 - **Opening**: the reason for the email or the request in the first two lines.
   No preamble, no "I hope you are well" unless the relationship calls for it.
-- **Body**: only what the recipient needs to act. One idea per paragraph,
-  short paragraphs, a list when there are several items or steps.
+- **Body**: only what the recipient needs to understand or act. One idea per
+  paragraph, short paragraphs, a list when there are several items or steps.
 - **Request**: when the recipient must answer or act, one clear call to
   action, with its deadline when there is one. Several requests: number them
   so they can be answered point by point. An email that only informs needs
