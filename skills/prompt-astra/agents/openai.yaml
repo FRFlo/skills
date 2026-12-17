@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prompt Astra"
+  short_description: "Draft clear, verifiable prompts for Astra and Codex"
+  default_prompt: "Use $prompt-astra to turn my request into a concise, verifiable prompt for Astra or Codex."
