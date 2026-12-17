@@ -19,6 +19,10 @@ Boundaries: [Permitted scope, invariants, exclusions and approval gates.]
 Verify: [Checks, expected outcomes and evidence to report.]
 ```
 
+## Pick the pattern
+
+For an instruction audit, intent check, bug, persistent goal, overnight batch, audio or video review, creative brief, side-by-side comparison, self-audit, or an in-flight correction, read [the matching pattern](references/patterns.md). Use only what applies. Carry forward the user's latest directions, challenge consequential assumptions with evidence, and keep working on independent authorized pieces when another piece is blocked.
+
 ## Verification and stopping
 
 - Prefer an existing, applicable test command verified from the user's context. For each check, say what passing looks like. If the command is unknown, ask the receiving agent to discover the repository's existing checks; never invent their names or claim they ran. For subjective work, use concrete acceptance examples and ask for review when taste remains undecided.
