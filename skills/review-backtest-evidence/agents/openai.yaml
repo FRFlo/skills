@@ -1,0 +1,6 @@
+interface:
+  display_name: "Review Backtest Evidence"
+  short_description: "Audit simulated performance claims without trading"
+  default_prompt: "Use $review-backtest-evidence to review the supplied backtest claim and explain what the evidence supports."
+policy:
+  allow_implicit_invocation: false
