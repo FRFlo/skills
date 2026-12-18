@@ -10,7 +10,7 @@ Ces skills en enchaînent d’autres. Ils se lancent explicitement, par exemple 
 | --- | --- | --- | --- |
 | [fix-send](skills/fix-send/SKILL.md) | Corriger un bug | `systematic-debugging`, `ponytail`, `karpathy-guidelines` | `full-send` |
 | [think-send](skills/think-send/SKILL.md) | Une fonctionnalité encore floue | `grilling`, `show-me`, `domain-modeling`, `codebase-design` | `full-send` |
-| [ui-feature](skills/ui-feature/SKILL.md) | Une fonctionnalité d’interface, avec `ui-feature animations` pour les seules animations | `build-design`, `prototype`, `state-machine`, `break-ui`, `better-interface`, `interface-review`, `remove-`, `improve-`, `review-animations`, `animate`, etc. | `full-stop`, une seule PR |
+| [ui-feature](skills/ui-feature/SKILL.md) | Une fonctionnalité d’interface, avec `ui-feature animations` pour les seules animations | `build-design`, `new-page`, `prototype`, `state-machine`, `break-ui`, `better-interface`, `interface-review`, `remove-`, `improve-`, `review-animations`, `animate`, etc. | `full-stop`, une seule PR |
 | [deep-review](skills/deep-review/SKILL.md) | Relire un changement important | `ponytail-review`, `security-audit`, `sol-loop` ou `council`, `receiving-code-review` | rapport |
 | [sweep](skills/sweep/SKILL.md) | Nettoyer un dépôt | `ponytail-audit`, `ponytail-debt`, `prune-tests`, `security-audit` | `full-stop`, une PR par lot |
 | [revive](skills/revive/SKILL.md) | Vieille PR ou vieux fil | `catch-up`, `takeover`, `modernize`, `leaving-pr-comments` | `full-stop` |
@@ -54,6 +54,7 @@ Ces skills en enchaînent d’autres. Ils se lancent explicitement, par exemple 
 | [break-ui](skills/break-ui/SKILL.md) | Tester une interface avec des données extrêmes et relever les problèmes. |
 | [designing-data-visualizations](skills/designing-data-visualizations/SKILL.md) | Choisir, concevoir et améliorer des graphiques et visualisations de données. |
 | [mobile-native](skills/mobile-native/SKILL.md) | Adapter une application web aux usages et aux interactions mobiles. |
+| [new-page](skills/new-page/SKILL.md) | Trouver une direction pour une nouvelle page entière sans maquette, puis la construire. |
 | [prototype](skills/prototype/SKILL.md) | Créer et comparer plusieurs variantes d'une interface ; invocation explicite. |
 | [tailwind-4-docs](skills/tailwind-4-docs/SKILL.md) | Consulter la documentation et les usages de Tailwind CSS v4. |
 | [unslop](skills/unslop/SKILL.md) | Revoir et améliorer une interface pour lui donner une identité visuelle propre. |
@@ -132,7 +133,7 @@ Pour choisir parmi tous les skills, lancez `npx skills add FRFlo/skills`. Ajoute
 - [heydamir/unslop](https://github.com/heydamir/unslop) : unslop, créé par [Damir Sokolovsky](https://github.com/heydamir), sous licence [CC BY 4.0](skills/unslop/LICENSE).
 - [tommy0103/better-readme-skill](https://github.com/tommy0103/better-readme-skill) : better-readme.
 
-Les autres skills (`commit`, `file-pr`, `create-agents-md`, `create-identity-skill`, `pick-library`, `guided-request`, `write-email` et les combinaisons) sont écrits dans ce dépôt : la synchronisation ne les touche pas.
+Les autres skills (`commit`, `file-pr`, `create-agents-md`, `create-identity-skill`, `pick-library`, `guided-request`, `write-email`, `new-page` et les combinaisons) sont écrits dans ce dépôt : la synchronisation ne les touche pas. `new-page` adapte des idées de [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill), sous licence [MIT](skills/new-page/LICENSE).
 
 Les révisions importées sont consignées dans [skills-sources.lock.json](skills-sources.lock.json). Le workflow [Actualiser les skills](.github/workflows/update-skills.yml) vérifie les sources chaque lundi à 6 h UTC et ouvre ou actualise une pull request si nécessaire. Il peut aussi être lancé manuellement depuis GitHub Actions. L’ouverture de pull requests par GitHub Actions doit être autorisée dans les paramètres du dépôt. Les chemins des skills et les licences à copier sont définis dans ce fichier JSON.
 
