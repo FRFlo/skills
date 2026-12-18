@@ -40,10 +40,14 @@ Then apply this rule everywhere below:
 
 1. **Choose the direction.**
    - With a Figma file or an image, use `build-design`.
-   - Without one, use `prototype`, let the user pick a variant, then keep only
-     that one.
+   - For a whole new page without one, use `new-page`. It shows three
+     directions; build the one the user picks.
+   - For anything else without one, use `prototype`, let the user pick a
+     variant, then keep only that one.
 2. **Wire it to real data** in the project's own way, not mocks.
-3. **Check every state** with `state-machine`, and let the user look.
+3. **Check every state** with `state-machine`, and let the user look. Where the
+   screen saves or refreshes data, include a second click during a save, a late
+   response, stale data told apart from zero, and a draft kept after an error.
 
 ## Phase 2: Finish
 
