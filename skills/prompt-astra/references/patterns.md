@@ -18,3 +18,12 @@ Use only the matching pattern. Bracketed information is task-specific input, not
 State the changed constraint and what stays unchanged. Keep completed work unless the new information invalidates it. Recheck affected work and dependent acceptance criteria, preserve the deadline unless explicitly changed, and report any revised priorities at the next checkpoint. Do not restart by default; say if the client cannot steer an in-flight run.
 
 These are original drafting guides inspired by [@0xCodez’s post](https://x.com/0xcodez/status/2131667061084446925) and its [full article](https://www.xitter.cf/0xCodez/article/2131667061084446925) (English mirror). They do not reproduce the source prompts or prescribe product settings.
+
+## Match the amount of autonomy
+
+- **Explain, don’t edit.** Ask the agent to read the relevant code, trace one concrete input to its output, cite the relevant symbols or file locations, and distinguish observed behavior from inference. Do not edit files or run commands with side effects.
+- **Compare before choosing.** If the user wants a decision before implementation, ask for two simple options, the main trade-off, and a recommendation. Make the decision the stop point; do not authorize a patch.
+- **Diagnose before changing.** For a diagnosis-only request, ask for the observed symptom, evidence for the likely cause, uncertainty, and the smallest proposed next step. Do not silently turn the diagnosis into implementation.
+- **Review safely.** Report security findings defensively, with location, impact, and remediation; redact secrets and do not request exploits. For suspected dead code, check imports, runtime registration and configuration, label weak evidence, and list candidates before proposing deletion.
+
+Inspired by [@ldt0545’s workflow examples](https://x.com/ldt0545/status/2133227456018649188).
