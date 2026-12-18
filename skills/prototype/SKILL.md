@@ -49,6 +49,8 @@ If there is no project (empty directory, or the user is just exploring), skip to
 
 ### Phase 3 — Choose directions
 
+For a new public landing page, portfolio or product page without an approved composition, use [asset-led direction](references/asset-led-direction.md) when the brief or approved material can anchor the design. Skip it for app flows, dashboards and small components.
+
 Default **3 variants**; up to 5 when the user asks or the design space is genuinely wide. More than 5 dilutes the comparison.
 
 Before writing any code, list the set: a name and an axis for each. Names describe the direction — "Quiet", "Editorial", "Playful", "Dense" — never "Option A/B/C". If two proposed directions would differ only in accent color or copy, they are one direction; replace one with a real alternative (different layout, different interaction model, different motion story).
