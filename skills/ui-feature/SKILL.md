@@ -55,6 +55,8 @@ Then apply this rule everywhere below:
 2. **Review it** with `better-interface`, which covers `better-accessibility`,
    `better-layout`, `better-writing`, `better-typography`, `better-colors` and
    `better-ui`. Add `mobile-native` for a web app used on phones.
+   Also check the Alignment rules in `../new-page/SKILL.md`: tinted chips and
+   rows line up by their text, not their background.
 3. **Let the user choose once**: the breaks, the findings and the design
    decisions together, each with a recommendation.
 4. **Fix** what was chosen, each with the skill that owns it. Use `unslop` only

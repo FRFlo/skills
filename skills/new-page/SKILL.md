@@ -73,6 +73,19 @@ language with `better-writing`, then check it against
   glow, or purple the brand does not own.
 - Photographs or drawings, not both on one page.
 
+### Alignment
+
+- Align the text, not the box. When a chip or a row with a tinted background,
+  hover included, sits in a column of plain text, let the background hang
+  outside: a negative inline margin equal to its own padding
+  (`padding-inline: 8px; margin-inline: -8px`), at the start only for a chip.
+- Its text or icon then starts on the same line as the headings and plain rows,
+  and a row's trailing values end on the same line too.
+- The column needs at least that much padding, or a scrolling or clipping
+  parent cuts the tint. Leave the row's width automatic: `width: 100%` pulls its
+  trailing edge in.
+- Cards, fields and solid buttons keep their box on the column edge.
+
 ### Photographs
 
 - One leads and is clearly the largest. Equal boxes are for goods to compare.
