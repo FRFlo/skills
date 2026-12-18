@@ -72,3 +72,11 @@ Follow the [specification](https://agentskills.io/specification) so that every t
 Store them where the project already does. Otherwise `.agents/skills/`, with `.claude/skills` as a symlink to it if Claude Code is used.
 
 For the design and voice of a product, the `create-identity-skill` skill builds the reference, the skill and the checks.
+
+### Codex: verify installation, not just repository layout
+
+A skills catalogue can keep source files under `skills/`; a consuming repo can install the chosen workflow under `.agents/skills/<name>/SKILL.md`. Use `~/.agents/skills` only for intentional personal reuse across projects. Neither directory replaces the scoped `AGENTS.md` rules. Do not move the catalogue or copy all workflows into the root file just to make discovery work.
+
+In a fresh session in the consuming repo, check three cases separately: discover the installed name; invoke the skill explicitly; give a matching natural-language request and check whether it selects the skill. Add one unrelated prompt to catch accidental triggering. A trial against pasted instructions checks their behavior, not native discovery. Keep release, merge, or other consequential workflows explicitly invoked and constrained by approvals, even if a harness can select skills automatically.
+
+See the [Codex customization guide](https://learn.chatgpt.com/docs/customization/overview) and the [discussion that prompted this clarification](https://x.com/ldt0545/status/2133905663243788579).
