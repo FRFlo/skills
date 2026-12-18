@@ -21,6 +21,7 @@ To find what has not been settled. For each line: look at what the code does, an
 | What the accent is for | Action only, action and selection, decoration too | A screen with the accent removed elsewhere |
 | Statuses: how many, which colours, distance from the accent | Fewer, more, with or without the accent | Full list of statuses |
 | Badges | Translucent, solid, outline | On each surface, ratios |
+| Where the colour comes from | Existing brand, the subject's material or light, free choice | Same screen in each |
 | Neutral ramp | Rebuild, clean, leave | Before and after |
 | Contours of fields and controls | 3:1, discreet with another sign | Form |
 | Charts and categories | Brand first, distinct hues, one ramp | A real chart, colour-blind view |
@@ -47,6 +48,7 @@ To find what has not been settled. For each line: look at what the code does, an
 | Mobile navigation | Tab bar, menu, header | Screens and number of taps |
 | Place of rare or sensitive actions | Account menu, page, confirmation | Current route |
 | What is seen first on each main screen | Free answer, then order of blocks | Screen as is and reordered |
+| Common generated-page devices: label above a heading, `01/02` counters, three equal cards, badges, glow | Keep, limit, ban, each one | Each one found, on its screen |
 | Login and first visit | Form first, explanation first | Phone and desktop |
 
 ## Components and patterns
@@ -71,6 +73,7 @@ To find what has not been settled. For each line: look at what the code does, an
 | Library, size, stroke | Single one | Row of real icons |
 | Emoji | Never, in content, welcome | Messages |
 | Illustrations, photos, gradients | Nowhere, marketing only, everywhere | – |
+| Photos and drawings on one page | One or the other, both | Same page in each |
 | Icon alone or with a label | Frequent actions only | Toolbar |
 
 ## Motion
