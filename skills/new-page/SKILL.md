@@ -40,15 +40,21 @@ Each is one sentence on the idea, what dominates the opening, the type, the
 colour and its source, and what it costs. They must differ in composition, not
 in tint. Reject one that would still fit if you swapped in a rival's name.
 
+For a page that has to be remembered, build each direction from
+[concept.md](references/concept.md): an idea drawn from the subject's own world,
+and the one moment that carries it.
+
 Sketch the three openings with the real words, at desktop and phone width, in
-throwaway files. Recommend one, then **stop and let the user choose**. Skip the
-wait only when the user told you to decide.
+throwaway files, using [composition.md](references/composition.md). Recommend
+one, then **stop and let the user choose**. Skip the wait only when the user
+told you to decide.
 
 ## 4. Plan the sections
 
 One line per section: the question a visitor has at that point, the answer, and
 the evidence that proves it. Cut a section with no new question or no evidence.
-The content sets the number of sections; there is no quota.
+The content sets the number of sections; there is no quota. Give neighbouring
+sections different shapes.
 
 A dashboard or tool has no such plan: it opens inside the task.
 
@@ -113,15 +119,24 @@ language with `better-writing`, then check it against
 ### Motion
 
 - One motion idea for the page, on the object concerned. Everything else is
-  quiet.
-- Keep native scrolling. No decorative loop.
+  quiet, but main actions and links still answer the visitor.
+- Keep native scrolling. No decorative loop: only the object that carries the
+  idea may move at rest.
+- For a signature moment, follow [motion.md](references/motion.md). The page must
+  already look finished with motion off.
 - Reduced motion goes straight to the result, and nothing stays hidden until a
   script runs.
 
 ## 6. Check
 
-Prove it with `visual-proof`. Then report the direction, what you assumed, what
-the user must supply and what you could not check.
+Cut any effect that adds nothing. Go through [ready.md](references/ready.md),
+then prove the page with `visual-proof`, including its outside reading. Compare
+that reader's sentence with the chosen idea: if they differ, fix the page, not
+the sentence.
 
-Adapted from [Taste Skill](https://github.com/Leonxlnx/taste-skill) by Leonxlnx,
-under the [MIT license](LICENSE).
+Then report the direction, what you assumed, what the user must supply and what
+you could not check.
+
+Adapted from [Taste Skill](https://github.com/Leonxlnx/taste-skill) by Leonxlnx
+and from [awwwards](https://github.com/juliobsz/skills) by juliobsz, both under
+the [MIT license](LICENSE).
