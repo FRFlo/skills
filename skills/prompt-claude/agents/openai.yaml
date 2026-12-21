@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prompt Claude"
+  short_description: "Draft clear, checkable prompts for Claude and Claude Code"
+  default_prompt: "Use $prompt-claude to turn my request into a concise, verifiable prompt for Claude Code."

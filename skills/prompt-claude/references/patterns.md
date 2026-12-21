@@ -1,0 +1,21 @@
+# Prompt patterns for Claude
+
+Use only the matching pattern. Bracketed information is task-specific input, not an instruction to invent facts.
+
+1. **Bug.** Give the symptom as users see it, where to look, and any known repro, log or last-known-good version. Ask for a failing test that reproduces it first, then the smallest fix, then the reproduction and the related tests again. State what must not change (a public interface, a data format). Report the commands and outputs.
+
+2. **Feature still vague.** Do not invent the missing decisions. Write a first prompt that asks Claude to interview the user about the open points (limits, failure behaviour, what is out of scope) until it could write the spec, then write it to [spec file]. Building happens in a fresh session from that file, so the build starts with a clean context and a written definition of done. When the user already knows what they want, say how ambitious the result should be and list what "complete" includes.
+
+3. **Unattended run.** Answer the five questions of step 3 in the skill: done, check, reach, stop, result. Give the whole task up front in one prompt rather than in pieces. Ask for progress kept in a file and in commits, decisions made within scope noted for the report, approval-gated actions parked rather than taken, and a final report with what passed, what did not run, and how to revert. If work splits into pieces, ask for the split to be proposed first; pieces that run at once never touch the same files, and a piece that depends on another waits for it to be integrated. Offer a goal condition or a stop hook as settings, outside the prompt, when the user's tool supports them; never enable them on their behalf.
+
+4. **Subagent brief.** The receiver starts with nothing. Say what the work is for, what is already known (and ruled out), the exact question, what it may and may not do (read-only, files in scope), and the shape of the answer: compact, with file and line for each claim, observed facts separate from inference. Ask for a result the caller can use without rereading the sources.
+
+5. **Independent reviewer.** Give the diff, the spec or acceptance criteria and the repository's review rules, not the author's reasoning. Ask for problems that affect correctness, each tied to code or a reproduction, with severity; cap or skip style, because a reviewer asked to find problems always finds some, and fixing every nit adds churn. The reviewer finds; the author fixes; nobody approves their own work.
+
+6. **System prompt for an app on the API.** One line of role, then what only the author knows: audience, product, the quality bar, the rules with their reasons, and what to do when a request falls outside scope. Mark user-pasted and retrieved content as data. Describe tools as contracts: what each does, when to use it and when not, what each parameter means, what it does not return. Leave out instructions that stand in for request settings (thinking depth, forcing a tool, prefilling the reply, a JSON-only incantation): note them for the code instead, with the `claude-api` skill when available. Ask for reply length and tone in the prompt; the effort setting barely changes them.
+
+7. **Rework an old prompt.** Keep the user's intent and every real constraint with its reason. Remove or rewrite what step 4 of the skill lists, and patches for a model nobody uses anymore. Keep what is context, exact scripts for fragile operations, confirmation steps for risky actions and safety checks. Return the new prompt, then a short list of what was removed or rewritten and why. Every removal is a hypothesis: suggest running the old and new prompt on the same few real tasks. For a whole instruction file, use `create-agents-md`; for a whole harness or many prompts, `/claude-api prompt-audit` where available.
+
+8. **Steer a session that went wrong.** If Claude drifted once, a short correction that states what changed and what stays is enough. After two failed corrections, write a fresh prompt for a new session that folds in what was learned: the wrong assumption, the constraint it missed, the check that would have caught it. Keep completed work unless the new information invalidates it.
+
+These patterns are original wording informed by Anthropic's prompting guides and Claude Code documentation. They do not reproduce the guides' sample prompts.
