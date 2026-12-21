@@ -8,7 +8,7 @@ One rule, one home. Everywhere else, at most a pointer.
 Can a tool detect the violation?
 ├── Yes → lint rule, type, test or hook. In AGENTS.md: nothing, or the reason if the error message does not give it
 └── No
-    ├── Must it hold even if the agent ignores it? → permission, hook, branch protection. A line is not a barrier
+    ├── Must it hold even if the agent ignores it? → permission, hook, branch protection, CI. A line is not a barrier. `enforce-rules` picks the layer and names what it misses
     ├── Does it concern a single file? → comment in that file
     ├── Does it concern one folder? → nested AGENTS.md in that folder
     ├── Is it a procedure or a body of knowledge for one kind of task,

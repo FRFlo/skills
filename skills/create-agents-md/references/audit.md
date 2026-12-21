@@ -18,7 +18,7 @@ A file that only grows is being used as a log. A file deleted and recreated was 
 | **Keep** | Passes the test, true, right place | Nothing |
 | **Tighten** | Right idea, vague or wordy | Rewrite: trigger, action, reason |
 | **Move** | True and useful, but only for one folder or kind of task | Nested file, skill or docs, with a routing line |
-| **Enforce** | A check could do it | Propose the check. Delete the line once it exists, not before |
+| **Enforce** | A check could do it, or it must hold even when ignored | Propose the check, at the layer `enforce-rules` picks. Delete the line once it exists, not before, or shorten it to one sentence with the reason |
 | **Fix** | The code says otherwise | Correct it from the code, or ask if it states an intention |
 | **Delete** | Found by reading the repository, outdated, generic, duplicate | Record the reason |
 | **Ask** | Looks wrong or pointless but someone wrote it on purpose | Question to the user |
@@ -46,6 +46,10 @@ Check first the lines most often false: versions, commands, values, "not impleme
 | Same rule in several files | One copy per tool | One source, bridges |
 | Rule broken despite being written | Not loaded, vague, buried, contradicted | Fix that cause, do not add capitals |
 | Contradicts the lint config | One of them changed | The config wins unless the user says otherwise |
+| CAPITALS, "IMPORTANT", "NEVER" repeated | Written to make an older model listen; newer ones over-apply it to cases it was not meant for | One plain sentence with its reason. If it must hold, **Enforce** |
+| "Think hard", "be thorough", "take your time" | A wish about effort | Delete: effort is a setting, not a line |
+| Numbered steps for an ordinary task | A procedure kept where a goal would do | State the goal. A procedure that really is fixed (a release) becomes a skill |
+| A fix for one mistake, months old | Possibly a mistake of an earlier model | Check whether it still happens with the current one. A constraint stays; a workaround nobody can reproduce is **Ask** |
 
 ## 4. Restructure
 

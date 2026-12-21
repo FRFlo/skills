@@ -73,8 +73,10 @@ Ces skills en enchaînent d’autres. Ils se lancent explicitement, par exemple 
 | [create-agents-md](skills/create-agents-md/SKILL.md) | Créer, auditer et restructurer les fichiers `AGENTS.md` à partir du dépôt et des choix de l’utilisateur. |
 | [codebase-design](skills/codebase-design/SKILL.md) | Concevoir des interfaces de modules claires. |
 | [domain-modeling](skills/domain-modeling/SKILL.md) | Clarifier les concepts et le vocabulaire métier. |
+| [enforce-rules](skills/enforce-rules/SKILL.md) | Faire d’une règle dure des agents un contrôle au bon niveau (test, CI, règle de merge, permission, hook) et dire ce que ce niveau ne couvre pas. |
 | [file-pr](skills/file-pr/SKILL.md) | Ouvrir une pull request claire ou actualiser la description d’une PR ouverte. |
 | [grilling](skills/grilling/SKILL.md) | Mettre à l’épreuve un plan ou une décision. |
+| [prove-done](skills/prove-done/SKILL.md) | Prouver qu’un changement est fini par des contrôles rejouables : tests d’acceptation figés, parité avec la CI, copie propre, revue indépendante. |
 | [prune-tests](skills/prune-tests/SKILL.md) | Repérer les tests fragiles ou sans comportement utile. |
 | [receiving-code-review](skills/receiving-code-review/SKILL.md) | Évaluer les retours de revue avant de les appliquer. |
 | [show-me](skills/show-me/SKILL.md) | Expliquer un sujet avec des schémas et représentations visuelles. |
@@ -133,7 +135,7 @@ Pour choisir parmi tous les skills, lancez `npx skills add FRFlo/skills`. Ajoute
 - [heydamir/unslop](https://github.com/heydamir/unslop) : unslop, créé par [Damir Sokolovsky](https://github.com/heydamir), sous licence [CC BY 4.0](skills/unslop/LICENSE).
 - [tommy0103/better-readme-skill](https://github.com/tommy0103/better-readme-skill) : better-readme.
 
-Les autres skills (`commit`, `file-pr`, `create-agents-md`, `create-identity-skill`, `pick-library`, `guided-request`, `write-email`, `new-page` et les combinaisons) sont écrits dans ce dépôt : la synchronisation ne les touche pas. `new-page` adapte des idées de [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) et du skill `awwwards` de [juliobsz/skills](https://github.com/juliobsz/skills), tous deux sous licence [MIT](skills/new-page/LICENSE). `visual-proof` reprend aussi d’`awwwards` la relecture par un agent qui ne connaît pas l’intention.
+Les autres skills (`commit`, `file-pr`, `create-agents-md`, `create-identity-skill`, `pick-library`, `guided-request`, `write-email`, `new-page`, `enforce-rules`, `prove-done` et les combinaisons) sont écrits dans ce dépôt : la synchronisation ne les touche pas. `new-page` adapte des idées de [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) et du skill `awwwards` de [juliobsz/skills](https://github.com/juliobsz/skills), tous deux sous licence [MIT](skills/new-page/LICENSE). `visual-proof` reprend aussi d’`awwwards` la relecture par un agent qui ne connaît pas l’intention. `enforce-rules` et `prove-done` s’inspirent de l’article [Rethinking Claude Code best practices](https://claude.dev/blog/rethinking-claude-code-best-practices/), sans en reprendre le texte ni les prompts.
 
 Les révisions importées sont consignées dans [skills-sources.lock.json](skills-sources.lock.json). Le workflow [Actualiser les skills](.github/workflows/update-skills.yml) vérifie les sources chaque lundi à 6 h UTC et ouvre ou actualise une pull request si nécessaire. Il peut aussi être lancé manuellement depuis GitHub Actions. L’ouverture de pull requests par GitHub Actions doit être autorisée dans les paramètres du dépôt. Les chemins des skills et les licences à copier sont définis dans ce fichier JSON.
 
