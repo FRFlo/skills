@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prove Done"
+  short_description: "Prove a change is done with checks anyone can rerun"
+  default_prompt: "Use $prove-done to define what done means for this change and prove it with reproducible checks."

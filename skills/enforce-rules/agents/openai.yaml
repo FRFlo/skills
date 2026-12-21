@@ -1,0 +1,4 @@
+interface:
+  display_name: "Enforce Rules"
+  short_description: "Turn hard agent rules into checks at the layer that covers them"
+  default_prompt: "Use $enforce-rules to find the hard rules in this repository's agent instructions and propose where each should be enforced."

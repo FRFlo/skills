@@ -120,7 +120,7 @@ The ledger stays in its file. The message to the user is short:
 - files created or changed, and their size before and after;
 - **the rules that come from the user** (or "none, nobody could answer"), then those deduced from the repository or decided by you, which are the ones to reread;
 - what was left out on purpose, and where moved content went;
-- rules that should become checks, with the config to add;
+- rules that should become checks, with the layer `enforce-rules` would choose;
 - commands not verified, questions still open.
 
 Commit only if asked.
@@ -131,6 +131,8 @@ Ask whether agents may maintain the file. If so, put these two lines in it, in i
 
 > When a change makes a line here false, fix the line in the same commit.
 > Add a line only after a real mistake, next to the code it concerns, and remove one that a check now covers.
+
+Audit again after the team changes model or agent: lines written against an older model's mistakes are often over-applied by the next one.
 
 When an agent breaks a rule that is already written, the answer is rarely to repeat it louder. Check, in order: was the file loaded, is the rule specific enough to check, is it buried, does something contradict it, could a check enforce it?
 
