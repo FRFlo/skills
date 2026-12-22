@@ -1,6 +1,6 @@
 {
   "https://github.com/emilkowalski/skills.git": {
-    "commit": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+    "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
     "skills": [
       "animate",
       "animate-expo",
@@ -52,7 +52,7 @@
     "licenses": []
   },
   "https://github.com/heydamir/unslop.git": {
-    "commit": "896748a3220f50b16070b065941d9abba9e9b4f3",
+    "commit": "7b01aa91a3f0074dadc00d6d4b3d098ab12dcbfd",
     "skills": [
       "unslop"
     ],
@@ -88,7 +88,7 @@
     "licenses": []
   },
   "https://github.com/cloudflare/security-audit-skill.git": {
-    "commit": "15939b9ecd55c2dcf402c1fb053d370ac94da467",
+    "commit": "ff8913ca900023b4b50b7d0db54fb9c321d7d29f",
     "skills": [
       "security-audit"
     ],
@@ -111,7 +111,7 @@
     ]
   },
   "https://github.com/Tsuzat/Edra.git": {
-    "commit": "2b9b02599bb8775a3718defc70364101e656105d",
+    "commit": "6725ec467c086488044963ae5872e156afcdcdc2",
     "skills": [
       "tailwind-4-docs"
     ],
@@ -122,7 +122,7 @@
     "branch": "next"
   },
   "https://github.com/jakubkrehel/skills.git": {
-    "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+    "commit": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
     "skills": [
       "better-accessibility",
       "better-layout",
