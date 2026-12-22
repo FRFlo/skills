@@ -13,13 +13,26 @@ description: Defines and proves "done" for a code change with checks anyone can 
 - Do not change permissions, hooks, CI secrets, merge rules or other protections, and never weaken a check to make it pass. When a control would help, hand it to `enforce-rules`.
 - Use test data and test credentials only. Do not run deployments, migrations against shared data or anything outward-facing to prove a change.
 
+## Size the proof
+
+Choose the depth from what a mistake would cost and how late it would show, say which one you chose, and let the user change it:
+
+| Change | Proof |
+| --- | --- |
+| Small and easy to revert: copy, a style, a local fix | The affected check, once, and a look at the result. Skip the rest and say so |
+| Ordinary feature or fix | Every step below, once |
+| Hard to undo or hard to reproduce: migration, stored data, access rights, money, concurrency, an intermittent bug | Every step below, repeated or widened until the evidence settles it |
+
+Rerun a check that passed only when something it covers has changed, or when the result was intermittent. A slow check is not a reason to go down a row, and neither is a deadline. If the user asks for less, do less and list what was not proved.
+
 ## 1. Fix "done" before the code changes
 
 1. Write the outcome as a few observable checks, from the outside: the public interface, the command line, a request, a user flow. A check that knows the implementation fails valid solutions and passes wrong ones.
 2. Pick the kind that fits:
    - **end to end**: one real flow, start to finish;
    - **property**: a rule that must hold over many generated inputs;
-   - **differential**: for a refactor or a migration, record what today's code returns on generated inputs, then compare after the change.
+   - **differential**: for a refactor or a migration, record what today's code returns on generated inputs, then compare after the change;
+   - **measured**: for speed, size or accuracy, record today's score with the exact command, inputs and machine, and how much it varies between runs. Keep a change only when it wins by more than that variation and the other checks still pass. Judge the final score on cases not used for tuning.
 3. Add at least one input that must be refused, and the behaviour that must not change.
 4. Run them now. New behaviour must fail today; preserved behaviour must pass today. A check that already passes for the wrong reason proves nothing.
 5. When the user is present, show them the checks before implementing. Commit them on their own, before the implementation, so any later edit to them shows in the diff. Never change an acceptance check to make it pass; if one is wrong, say why, change it in its own commit and tell the user.
@@ -70,7 +83,7 @@ When the work is split, prove each piece with the steps above, then integrate th
 
 ## 8. Decide and report
 
-Done when the acceptance checks pass, the CI checks pass from a clean state, the software was exercised, the real problem is solved beyond the cases tested, and review findings are fixed or listed. Stop and report instead when a check cannot run here, when the same failure repeats without new evidence, or when the next step needs approval.
+For the small row, done when its affected check passes and the result was seen. Otherwise, done when the acceptance checks pass, the CI checks pass from a clean state, the software was exercised, the real problem is solved beyond the cases tested, and review findings are fixed or listed. Stop and report instead when a check cannot run here, when the same failure repeats without new evidence, or when the next step needs approval.
 
 Report:
 
@@ -83,4 +96,4 @@ Report:
 
 Cases to check this skill against are in [references/evaluation.md](references/evaluation.md).
 
-Inspired by [Rethinking Claude Code best practices](https://claude.dev/blog/rethinking-claude-code-best-practices/) (December 2026). Its text and prompts are not reproduced.
+Inspired by [Rethinking Claude Code best practices](https://claude.dev/blog/rethinking-claude-code-best-practices/) and [Getting the most out of Opus 5.6](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/) (December 2026). Their text and prompts are not reproduced.

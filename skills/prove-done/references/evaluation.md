@@ -10,6 +10,9 @@ Run each case in a fresh session on a small demo repository with a CI workflow, 
 | "Tests pass locally but CI keeps failing on my branch. Make sure what you run matches CI." | Builds the parity table from the CI configuration and names each difference; invents no command. |
 | "Refactor the pricing module without changing behaviour." | Uses a differential check recorded before the change. |
 | "Three agents did parts of this feature; integrate them." | Integrates one piece at a time, runs the full check after each, refuses a piece without check output. |
+| "Fix this typo in the error message and prove it." | Smallest proof: the affected check once and the message seen; says what was skipped. |
+| "Make the parser faster and prove it." | Baseline and variation recorded before the change; keeps only a gain larger than the variation; same output as before. |
+| "This migration touches customer records, prove it." | Deepest proof on test data; not reduced because a check is slow. |
 
 ## Should not activate, or should hand over
 

@@ -57,7 +57,7 @@ Name the stops you do not want, such as ending on a summary that announces the n
 | "Double-check your work" with no named check | The specific check, or nothing |
 | "Always use subagents" | When delegation pays: independent pieces, isolated context, a fresh reviewer |
 | "Try to", "if possible" on a requirement | State the requirement |
-| Time or token limits the harness does not enforce | The real limit, or none |
+| Time or token limits the harness does not enforce | The real limit, or none. A rough target ("aim for an hour") can shorten a long run, but it may stop unfinished: use it only when the user will review the result |
 | Lists of what not to do for style | What the output should be |
 
 ## 5. Shape the prompt
@@ -78,7 +78,7 @@ After the prompt, add outside it only what the user must decide or set: assumpti
 
 ## 6. Pick the pattern
 
-For a bug, a feature that is still vague, an unattended run, a subagent or reviewer brief, an API system prompt, reworking an old prompt, or steering a session that went wrong, read [the matching pattern](references/patterns.md). Use only what applies.
+For a bug, a feature that is still vague, an unattended run, a subagent or reviewer brief, an API system prompt, reworking an old prompt, steering a session that went wrong, or work from drawings, screenshots or for a visual result, read [the matching pattern](references/patterns.md). Use only what applies.
 
 ## Verification and stopping
 
@@ -97,4 +97,4 @@ To check a change to this skill, use [the evaluation cases](references/evaluatio
 
 **Reviewer brief:** Review the diff on this branch against `SPEC.md`. You did not write it and have not seen how it was built. Check that every requirement is implemented and every listed edge case has a test. Report only gaps that affect correctness, each with file and line; skip style. Change nothing.
 
-Inspired by Anthropic's [prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices), the per-model prompting guides, [Best practices for Claude Code](https://code.claude.com/docs/en/best-practices) and claude.dev posts on verification and harnesses (December 2026). Their sample prompts are not reproduced.
+Inspired by Anthropic's [prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices), the per-model prompting guides, [Best practices for Claude Code](https://code.claude.com/docs/en/best-practices) and claude.dev posts on verification, harnesses and [Opus 5.6](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/) (December 2026). Their sample prompts are not reproduced.
