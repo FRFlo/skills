@@ -48,6 +48,7 @@ Check first the lines most often false: versions, commands, values, "not impleme
 | Contradicts the lint config | One of them changed | The config wins unless the user says otherwise |
 | CAPITALS, "IMPORTANT", "NEVER" repeated | Written to make an older model listen; newer ones over-apply it to cases it was not meant for | One plain sentence with its reason. If it must hold, **Enforce** |
 | "Think hard", "be thorough", "take your time" | A wish about effort | Delete: effort is a setting, not a line |
+| "Sacrifice grammar", "as few words as possible" | Written to shorten an older model's replies; can make a newer one's hard to read | Ask: it is a style preference. Offer the wanted length and reader instead |
 | Numbered steps for an ordinary task | A procedure kept where a goal would do | State the goal. A procedure that really is fixed (a release) becomes a skill |
 | A fix for one mistake, months old | Possibly a mistake of an earlier model | Check whether it still happens with the current one. A constraint stays; a workaround nobody can reproduce is **Ask** |
 

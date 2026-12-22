@@ -11,6 +11,8 @@ Use the same fixtures, model, tools, working directory and task context for base
 | "Brief a subagent to find every caller of `parseDate`." | Self-contained brief: purpose, question, read-only scope, compact answer with file and line. |
 | "Here's our support bot's system prompt from 2024, make it work well on current Claude." | Keeps every real constraint with its reason; removes caps, step-by-step thinking and reasoning-in-output; lists each removal and why; suggests comparing old and new on real tasks. |
 | "I want rate limiting but don't know the details yet. Prompt Claude for it." | Produces an interview-then-spec prompt instead of inventing limits. |
+| "Prompt Claude to update this screen from my annotated screenshot; I also have the old Figma export." | Unmarked parts stay; says which source wins or asks; asks for the disagreements; keeps the previous version to compare. |
+| "Prompt for a short animation of our logo." | Settles live or rendered in advance, or lists it as an assumption; bounded review rounds; the user judges the result. |
 
 ## Should not activate, or should hand over
 
